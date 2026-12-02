@@ -1,0 +1,2617 @@
+{
+ "products": [
+  {
+   "id": "broiler-starter",
+   "name": "Broiler Starter",
+   "code": "FF-BS 101",
+   "cat": "poultry",
+   "form": "Crumble",
+   "stage": "Day 1 – 10",
+   "short": "High-protein crumble for a strong start in the first ten days.",
+   "overview": "FFIL Broiler Starter is a crumble feed for the day 1 – 10 stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "25 kg",
+     "price": 1750
+    },
+    {
+     "size": "50 kg",
+     "price": 3500
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "22%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "5%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "4%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "12%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "7%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "3000 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "1%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.48%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "Day 1 – 4",
+     "v": "15 – 25 g"
+    },
+    {
+     "k": "Day 5 – 7",
+     "v": "30 – 40 g"
+    },
+    {
+     "k": "Day 8 – 10",
+     "v": "45 – 60 g"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the day 1 – 10 stage",
+    "Consistent crumble size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 420,
+   "status": "Published",
+   "featured": true,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "broiler-grower",
+   "name": "Broiler Grower",
+   "code": "FF-BG 102",
+   "cat": "poultry",
+   "form": "Pellet",
+   "stage": "Day 11 – 24",
+   "short": "Energy-dense pellet supporting rapid, uniform weight gain.",
+   "overview": "FFIL Broiler Grower is a pellet feed for the day 11 – 24 stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "50 kg",
+     "price": 3600
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "21%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "6%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "4.5%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "12%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "7%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "3100 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "0.9%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.42%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "Day 11 – 15",
+     "v": "65 – 90 g"
+    },
+    {
+     "k": "Day 16 – 20",
+     "v": "95 – 125 g"
+    },
+    {
+     "k": "Day 21 – 24",
+     "v": "130 – 150 g"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the day 11 – 24 stage",
+    "Consistent pellet size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 35,
+   "status": "Published",
+   "featured": false,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "broiler-finisher",
+   "name": "Broiler Finisher",
+   "code": "FF-BF 103",
+   "cat": "poultry",
+   "form": "Pellet",
+   "stage": "Day 25 – Market",
+   "short": "Finishing pellet for market weight and good carcass quality.",
+   "overview": "FFIL Broiler Finisher is a pellet feed for the day 25 – market stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "50 kg",
+     "price": 3400
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "19%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "6.5%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "5%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "12%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "7%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "3200 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "0.85%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.38%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "Day 25 – 28",
+     "v": "155 – 170 g"
+    },
+    {
+     "k": "Day 29 – 32",
+     "v": "175 – 190 g"
+    },
+    {
+     "k": "Day 33 – Market",
+     "v": "195 – 210 g"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the day 25 – market stage",
+    "Consistent pellet size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 260,
+   "status": "Published",
+   "featured": false,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "layer-grower",
+   "name": "Layer Grower",
+   "code": "FF-LG 201",
+   "cat": "poultry",
+   "form": "Mash",
+   "stage": "Week 9 – 18",
+   "short": "Controlled-energy mash that develops frame before lay.",
+   "overview": "FFIL Layer Grower is a mash feed for the week 9 – 18 stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "50 kg",
+     "price": 3350
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "16%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "3.5%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "6%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "12%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "8%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "2750 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "1%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.4%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "Week 9 – 12",
+     "v": "55 – 65 g"
+    },
+    {
+     "k": "Week 13 – 16",
+     "v": "65 – 75 g"
+    },
+    {
+     "k": "Week 17 – 18",
+     "v": "75 – 85 g"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the week 9 – 18 stage",
+    "Consistent mash size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 180,
+   "status": "Published",
+   "featured": false,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "layer-production",
+   "name": "Layer Production",
+   "code": "FF-LP 202",
+   "cat": "poultry",
+   "form": "Mash",
+   "stage": "Week 19 onward",
+   "short": "Calcium-rich mash for sustained egg output and shell strength.",
+   "overview": "FFIL Layer Production is a mash feed for the week 19 onward stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "50 kg",
+     "price": 3400
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "17%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "4%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "6%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "12%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "12%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "2750 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "3.8%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.42%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "Week 19 – 25",
+     "v": "95 – 105 g"
+    },
+    {
+     "k": "Week 26 – 50",
+     "v": "110 – 120 g"
+    },
+    {
+     "k": "Week 51 onward",
+     "v": "110 – 115 g"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the week 19 onward stage",
+    "Consistent mash size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 510,
+   "status": "Published",
+   "featured": true,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "sonali-feed",
+   "name": "Sonali Grower",
+   "code": "FF-SG 301",
+   "cat": "poultry",
+   "form": "Pellet",
+   "stage": "Day 15 – Market",
+   "short": "Formulated for the growth pattern of Sonali crossbreed birds.",
+   "overview": "FFIL Sonali Grower is a pellet feed for the day 15 – market stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "25 kg",
+     "price": 1730
+    },
+    {
+     "size": "50 kg",
+     "price": 3450
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "18%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "4.5%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "5%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "12%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "8%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "2900 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "0.9%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.4%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "Day 15 – 30",
+     "v": "40 – 60 g"
+    },
+    {
+     "k": "Day 31 – 45",
+     "v": "60 – 80 g"
+    },
+    {
+     "k": "Day 46 – Market",
+     "v": "80 – 95 g"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the day 15 – market stage",
+    "Consistent pellet size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 22,
+   "status": "Published",
+   "featured": false,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "fish-nursery",
+   "name": "Fish Nursery",
+   "code": "FF-FN 401",
+   "cat": "fish",
+   "form": "Floating · 0.8 mm",
+   "stage": "Fry & fingerling",
+   "short": "Fine floating crumbles for fry and early fingerlings.",
+   "overview": "FFIL Fish Nursery is a floating · 0.8 mm feed for the fry & fingerling stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "10 kg",
+     "price": 710
+    },
+    {
+     "size": "25 kg",
+     "price": 1780
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "35%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "6%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "5%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "11%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "13%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "3000 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "1.5%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.9%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "Fry (0.5 – 2 g)",
+     "v": "8 – 10% body wt."
+    },
+    {
+     "k": "Fingerling (2 – 10 g)",
+     "v": "6 – 8% body wt."
+    },
+    {
+     "k": "Feeds per day",
+     "v": "4 – 5 times"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the fry & fingerling stage",
+    "Consistent floating size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 140,
+   "status": "Published",
+   "featured": false,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "fish-starter",
+   "name": "Floating Fish Starter",
+   "code": "FF-FS 402",
+   "cat": "fish",
+   "form": "Floating · 2 mm",
+   "stage": "10 – 50 g",
+   "short": "Water-stable floating pellet for juvenile tilapia and carp.",
+   "overview": "FFIL Floating Fish Starter is a floating · 2 mm feed for the 10 – 50 g stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "25 kg",
+     "price": 1780
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "30%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "5%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "6%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "11%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "14%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "2900 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "1.4%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.8%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "10 – 25 g",
+     "v": "5 – 6% body wt."
+    },
+    {
+     "k": "25 – 50 g",
+     "v": "4 – 5% body wt."
+    },
+    {
+     "k": "Feeds per day",
+     "v": "3 – 4 times"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the 10 – 50 g stage",
+    "Consistent floating size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 300,
+   "status": "Published",
+   "featured": false,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "fish-grower",
+   "name": "Floating Fish Grower",
+   "code": "FF-FG 403",
+   "cat": "fish",
+   "form": "Floating · 3 – 4 mm",
+   "stage": "50 – 250 g",
+   "short": "Grower pellet balancing protein and energy for steady gain.",
+   "overview": "FFIL Floating Fish Grower is a floating · 3 – 4 mm feed for the 50 – 250 g stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "25 kg",
+     "price": 1830
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "28%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "5%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "6%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "11%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "14%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "2850 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "1.3%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.75%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "50 – 120 g",
+     "v": "3 – 4% body wt."
+    },
+    {
+     "k": "120 – 250 g",
+     "v": "2.5 – 3% body wt."
+    },
+    {
+     "k": "Feeds per day",
+     "v": "2 – 3 times"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the 50 – 250 g stage",
+    "Consistent floating size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 95,
+   "status": "Published",
+   "featured": true,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "pangas-feed",
+   "name": "Pangas Sinking Feed",
+   "code": "FF-PS 404",
+   "cat": "fish",
+   "form": "Sinking · 4 mm",
+   "stage": "100 g – Harvest",
+   "short": "Economical sinking pellet for pangas and bottom feeders.",
+   "overview": "FFIL Pangas Sinking Feed is a sinking · 4 mm feed for the 100 g – harvest stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "25 kg",
+     "price": 1830
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "25%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "5%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "7%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "11%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "15%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "2800 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "1.2%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.7%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "100 – 300 g",
+     "v": "3% body wt."
+    },
+    {
+     "k": "300 g – Harvest",
+     "v": "2 – 2.5% body wt."
+    },
+    {
+     "k": "Feeds per day",
+     "v": "2 times"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the 100 g – harvest stage",
+    "Consistent sinking size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 60,
+   "status": "Published",
+   "featured": false,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "dairy-feed",
+   "name": "Dairy Cattle Feed",
+   "code": "FF-DC 501",
+   "cat": "cattle",
+   "form": "Pellet",
+   "stage": "Lactating cows",
+   "short": "Concentrate pellet supporting milk yield and fat content.",
+   "overview": "FFIL Dairy Cattle Feed is a pellet feed for the lactating cows stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "25 kg",
+     "price": 1380
+    },
+    {
+     "size": "50 kg",
+     "price": 2750
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "20%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "4%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "10%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "12%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "10%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "2600 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "1%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.6%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "Maintenance",
+     "v": "1.5 – 2 kg / day"
+    },
+    {
+     "k": "Per litre of milk",
+     "v": "+ 400 – 500 g"
+    },
+    {
+     "k": "Dry cows",
+     "v": "2 – 3 kg / day"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the lactating cows stage",
+    "Consistent pellet size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 210,
+   "status": "Published",
+   "featured": true,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "fattening-feed",
+   "name": "Cattle Fattening Feed",
+   "code": "FF-CF 502",
+   "cat": "cattle",
+   "form": "Pellet",
+   "stage": "Growing & fattening",
+   "short": "Energy-rich concentrate for faster, healthier weight gain.",
+   "overview": "FFIL Cattle Fattening Feed is a pellet feed for the growing & fattening stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "50 kg",
+     "price": 2800
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "16%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "4%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "12%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "12%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "10%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "2700 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "0.8%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.5%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "150 – 250 kg body wt.",
+     "v": "2 – 3 kg / day"
+    },
+    {
+     "k": "250 – 350 kg body wt.",
+     "v": "3 – 4 kg / day"
+    },
+    {
+     "k": "350 kg +",
+     "v": "4 – 5 kg / day"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the growing & fattening stage",
+    "Consistent pellet size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 18,
+   "status": "Published",
+   "featured": false,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  {
+   "id": "calf-starter",
+   "name": "Calf Starter",
+   "code": "FF-CS 503",
+   "cat": "cattle",
+   "form": "Pellet",
+   "stage": "Week 2 – Month 4",
+   "short": "Palatable starter that encourages early rumen development.",
+   "overview": "FFIL Calf Starter is a pellet feed for the week 2 – month 4 stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "packs": [
+    {
+     "size": "25 kg",
+     "price": 1280
+    }
+   ],
+   "nutrition": [
+    {
+     "k": "Crude Protein (min)",
+     "v": "20%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "3.5%"
+    },
+    {
+     "k": "Crude Fibre (max)",
+     "v": "8%"
+    },
+    {
+     "k": "Moisture (max)",
+     "v": "12%"
+    },
+    {
+     "k": "Ash (max)",
+     "v": "9%"
+    },
+    {
+     "k": "Metabolizable Energy",
+     "v": "2800 kcal/kg"
+    },
+    {
+     "k": "Calcium",
+     "v": "0.9%"
+    },
+    {
+     "k": "Available Phosphorus",
+     "v": "0.5%"
+    }
+   ],
+   "feeding": [
+    {
+     "k": "Week 2 – 4",
+     "v": "100 – 300 g / day"
+    },
+    {
+     "k": "Month 2",
+     "v": "0.5 – 1 kg / day"
+    },
+    {
+     "k": "Month 3 – 4",
+     "v": "1 – 1.5 kg / day"
+    }
+   ],
+   "benefits": [
+    "Balanced protein and energy for the week 2 – month 4 stage",
+    "Consistent pellet size and quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "stock": 120,
+   "status": "Published",
+   "featured": false,
+   "shelfLife": "90 days from manufacture",
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  }
+ ],
+ "categories": [
+  {
+   "id": "poultry",
+   "name": "Poultry Feed",
+   "short": "Complete feeds for broiler, layer and Sonali birds at every stage of growth.",
+   "desc": "Balanced starter, grower and finisher feeds formulated for healthy growth, efficient feed conversion and consistent flock performance across commercial broiler, layer and Sonali farms.",
+   "color": "#C91D2B",
+   "img": "https://images.pexels.com/photos/26625882/pexels-photo-26625882.jpeg?auto=compress&cs=tinysrgb&w=2000",
+   "status": "Active"
+  },
+  {
+   "id": "fish",
+   "name": "Fish Feed",
+   "short": "Floating and sinking feeds for tilapia, pangas, carp and mixed culture ponds.",
+   "desc": "Extruded floating and sinking feeds sized for each stage of pond culture, designed for good water stability, high palatability and reduced feed wastage.",
+   "color": "#27277F",
+   "img": "https://images.pexels.com/photos/7509420/pexels-photo-7509420.jpeg?auto=compress&cs=tinysrgb&w=2000",
+   "status": "Active"
+  },
+  {
+   "id": "cattle",
+   "name": "Cattle Feed",
+   "short": "Dairy, fattening and calf feeds to support milk yield and healthy weight gain.",
+   "desc": "Concentrate feeds for dairy cows, fattening bulls and young calves, balanced with energy, protein and minerals to complement locally available roughage.",
+   "color": "#008B48",
+   "img": "https://images.pexels.com/photos/11357090/pexels-photo-11357090.jpeg?auto=compress&cs=tinysrgb&w=2000",
+   "status": "Active"
+  }
+ ],
+ "news": [
+  {
+   "id": "dealer-meet-2026",
+   "title": "FFIL hosts regional dealer meet in Bogura",
+   "cat": "Events",
+   "date": "2026-11-12",
+   "excerpt": "Dealers and distributors from northern districts joined the FFIL team to review the season and the new product line-up.",
+   "img": "https://images.pexels.com/photos/35069664/pexels-photo-35069664.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "status": "Published",
+   "body": "The programme brought together members of the FFIL sales, technical and quality teams with partners from across the region. Sessions covered seasonal demand, feed handling and storage, and how the company's product range fits different types of farms.\n\n## What was covered\n\nOur technical advisors presented practical guidance on brooding, pond management and dairy feeding, while the quality team explained how raw materials and finished feed are tested before dispatch.\n\n> “Our partners are closest to the farmer. Listening to them is how we keep improving our feed and our service.” — Head of Sales, FFIL\n\nFFIL plans to hold similar sessions in other regions over the coming months. Dealers and farmers who would like to take part can contact the sales office."
+  },
+  {
+   "id": "fish-feed-launch",
+   "title": "New floating fish feed range now available",
+   "cat": "Products",
+   "date": "2026-10-28",
+   "excerpt": "Three floating feed sizes for nursery, starter and grower ponds are now available through FFIL dealers.",
+   "img": "https://images.pexels.com/photos/7509420/pexels-photo-7509420.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "status": "Published",
+   "body": "The programme brought together members of the FFIL sales, technical and quality teams with partners from across the region. Sessions covered seasonal demand, feed handling and storage, and how the company's product range fits different types of farms.\n\n## What was covered\n\nOur technical advisors presented practical guidance on brooding, pond management and dairy feeding, while the quality team explained how raw materials and finished feed are tested before dispatch.\n\n> “Our partners are closest to the farmer. Listening to them is how we keep improving our feed and our service.” — Head of Sales, FFIL\n\nFFIL plans to hold similar sessions in other regions over the coming months. Dealers and farmers who would like to take part can contact the sales office."
+  },
+  {
+   "id": "lab-upgrade",
+   "title": "In-house laboratory adds raw material testing",
+   "cat": "Quality",
+   "date": "2026-10-15",
+   "excerpt": "The FFIL quality team has expanded testing for incoming maize, soybean meal and other key ingredients.",
+   "img": "https://images.pexels.com/photos/8442281/pexels-photo-8442281.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "status": "Published",
+   "body": "The programme brought together members of the FFIL sales, technical and quality teams with partners from across the region. Sessions covered seasonal demand, feed handling and storage, and how the company's product range fits different types of farms.\n\n## What was covered\n\nOur technical advisors presented practical guidance on brooding, pond management and dairy feeding, while the quality team explained how raw materials and finished feed are tested before dispatch.\n\n> “Our partners are closest to the farmer. Listening to them is how we keep improving our feed and our service.” — Head of Sales, FFIL\n\nFFIL plans to hold similar sessions in other regions over the coming months. Dealers and farmers who would like to take part can contact the sales office."
+  },
+  {
+   "id": "farmer-training",
+   "title": "Poultry farm management workshop for 120 farmers",
+   "cat": "Farmer Support",
+   "date": "2026-10-02",
+   "excerpt": "A one-day workshop on brooding, biosecurity and feed management was held with local farmers.",
+   "img": "https://images.pexels.com/photos/26625882/pexels-photo-26625882.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "status": "Published",
+   "body": "The programme brought together members of the FFIL sales, technical and quality teams with partners from across the region. Sessions covered seasonal demand, feed handling and storage, and how the company's product range fits different types of farms.\n\n## What was covered\n\nOur technical advisors presented practical guidance on brooding, pond management and dairy feeding, while the quality team explained how raw materials and finished feed are tested before dispatch.\n\n> “Our partners are closest to the farmer. Listening to them is how we keep improving our feed and our service.” — Head of Sales, FFIL\n\nFFIL plans to hold similar sessions in other regions over the coming months. Dealers and farmers who would like to take part can contact the sales office."
+  },
+  {
+   "id": "dairy-guide",
+   "title": "Dairy feeding guide published in Bangla",
+   "cat": "Farmer Support",
+   "date": "2026-09-18",
+   "excerpt": "A practical guide to concentrate feeding for small and medium dairy farms is now free to download.",
+   "img": "https://images.pexels.com/photos/11357090/pexels-photo-11357090.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "status": "Published",
+   "body": "The programme brought together members of the FFIL sales, technical and quality teams with partners from across the region. Sessions covered seasonal demand, feed handling and storage, and how the company's product range fits different types of farms.\n\n## What was covered\n\nOur technical advisors presented practical guidance on brooding, pond management and dairy feeding, while the quality team explained how raw materials and finished feed are tested before dispatch.\n\n> “Our partners are closest to the farmer. Listening to them is how we keep improving our feed and our service.” — Head of Sales, FFIL\n\nFFIL plans to hold similar sessions in other regions over the coming months. Dealers and farmers who would like to take part can contact the sales office."
+  },
+  {
+   "id": "warehouse-expansion",
+   "title": "Additional warehouse capacity for faster dispatch",
+   "cat": "Company",
+   "date": "2026-09-05",
+   "excerpt": "New storage space helps FFIL keep stock closer to dealers during peak season.",
+   "img": "https://images.pexels.com/photos/29519165/pexels-photo-29519165.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "status": "Published",
+   "body": "The programme brought together members of the FFIL sales, technical and quality teams with partners from across the region. Sessions covered seasonal demand, feed handling and storage, and how the company's product range fits different types of farms.\n\n## What was covered\n\nOur technical advisors presented practical guidance on brooding, pond management and dairy feeding, while the quality team explained how raw materials and finished feed are tested before dispatch.\n\n> “Our partners are closest to the farmer. Listening to them is how we keep improving our feed and our service.” — Head of Sales, FFIL\n\nFFIL plans to hold similar sessions in other regions over the coming months. Dealers and farmers who would like to take part can contact the sales office."
+  }
+ ],
+ "pages": [
+  {
+   "id": "home",
+   "title": "Home",
+   "slug": "/",
+   "status": "Published",
+   "updated": "2026-11-24",
+   "seoTitle": "Foster Feed Industries Ltd. — Poultry, Fish & Cattle Feed",
+   "seoDesc": "Quality animal feed for farmers, dealers and distributors across Bangladesh.",
+   "builtIn": true,
+   "system": true,
+   "sections": [
+    {
+     "id": "s1",
+     "type": "slider",
+     "enabled": true,
+     "fields": {
+      "slides": [
+       {
+        "url": "https://videos.pexels.com/video-files/4458054/4458054-hd_1920_1080_24fps.mp4",
+        "small": "https://videos.pexels.com/video-files/4458054/4458054-sd_960_540_24fps.mp4",
+        "poster": "/assets/hero-poultry.jpg",
+        "label": "Poultry Feed",
+        "eyebrow": "Poultry · Fish · Cattle Feed",
+        "title": "Building a Better Future Through Quality Animal Nutrition",
+        "desc": "Discover feed solutions and business information from Foster Feed Industries Ltd. Supporting the people and businesses connected to agriculture."
+       },
+       {
+        "url": "https://videos.pexels.com/video-files/7666907/7666907-hd_1280_720_30fps.mp4",
+        "small": "https://videos.pexels.com/video-files/7666907/7666907-sd_640_360_30fps.mp4",
+        "poster": "/assets/hero-fish.jpg",
+        "label": "Fish Feed",
+        "eyebrow": "Fish Feed",
+        "title": "Floating and Sinking Feeds for Every Pond",
+        "desc": "Feeds for tilapia, pangas, carp and mixed culture ponds, sized for each stage with good water stability."
+       },
+       {
+        "url": "https://videos.pexels.com/video-files/10041433/10041433-hd_1920_1080_24fps.mp4",
+        "small": "https://videos.pexels.com/video-files/10041433/10041433-sd_960_540_24fps.mp4",
+        "poster": "/assets/hero-cattle.jpg",
+        "label": "Cattle Feed",
+        "eyebrow": "Cattle Feed",
+        "title": "Balanced Nutrition for Healthier, Stronger Herds",
+        "desc": "Dairy, fattening and calf feeds to support milk yield and healthy weight gain."
+       },
+       {
+        "url": "https://videos.pexels.com/video-files/14416222/14416222-hd_1280_720_60fps.mp4",
+        "small": "https://videos.pexels.com/video-files/14416222/14416222-sd_960_540_30fps.mp4",
+        "poster": "/assets/hero-farmers.jpg",
+        "label": "Farmers & Dealers",
+        "eyebrow": "Partnership",
+        "title": "Growing Together With the Farmers of Bangladesh",
+        "desc": "We work with dealers, distributors and farmers to deliver consistent, well-balanced feed."
+       }
+      ],
+      "seconds": "8",
+      "cta1": "Explore Our Products",
+      "cta1Link": "/products",
+      "cta2": "Contact Our Team",
+      "cta2Link": "/contact"
+     }
+    },
+    {
+     "id": "s2",
+     "type": "categoryStrip",
+     "enabled": true,
+     "fields": {}
+    },
+    {
+     "id": "s3",
+     "type": "textImage",
+     "enabled": true,
+     "fields": {
+      "bg": "White",
+      "eyebrow": "About FFIL",
+      "title": "Committed to Better Animal Nutrition",
+      "text": "Foster Feed Industries Ltd. (FFIL) manufactures poultry, fish and cattle feed for farms across Bangladesh. From our head office in Mirpur DOHS, Dhaka, we work with dealers, distributors and farmers to deliver consistent, well-balanced feed.\n\nEvery batch is formulated by our nutrition team, produced under documented quality checks and packed for safe storage, so farmers get the same result from the first bag to the last.",
+      "points": [
+       {
+        "t": "Formulated feeds"
+       },
+       {
+        "t": "In-house testing"
+       },
+       {
+        "t": "Dealer network"
+       },
+       {
+        "t": "Farmer support"
+       }
+      ],
+      "image": "https://images.pexels.com/photos/36176037/pexels-photo-36176037.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "image2": "",
+      "imageStyle": "House",
+      "badgeValue": "120+",
+      "badgeLabel": "Dealers nationwide",
+      "side": "Left",
+      "button": "Discover Our Company →",
+      "buttonLink": "/about",
+      "button2": "",
+      "button2Link": ""
+     }
+    },
+    {
+     "id": "s4",
+     "type": "stats",
+     "enabled": true,
+     "fields": {
+      "style": "Green line",
+      "items": [
+       {
+        "v": "13",
+        "k": "Feed products"
+       },
+       {
+        "v": "3",
+        "k": "Animal categories"
+       },
+       {
+        "v": "120+",
+        "k": "Dealers & distributors"
+       },
+       {
+        "v": "40+",
+        "k": "Districts served"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s5",
+     "type": "products",
+     "enabled": true,
+     "fields": {
+      "bg": "Light",
+      "eyebrow": "Products",
+      "title": "Explore Our Feed Solutions",
+      "text": "Discover our product range and explore the available feed solutions.",
+      "source": "Product categories",
+      "limit": "3",
+      "more": "View All Products",
+      "moreLink": "/products"
+     }
+    },
+    {
+     "id": "s6",
+     "type": "products",
+     "enabled": true,
+     "fields": {
+      "bg": "White",
+      "eyebrow": "Featured",
+      "title": "Popular With Our Farmers",
+      "text": "",
+      "source": "Featured products",
+      "limit": "4",
+      "more": "Full Catalogue",
+      "moreLink": "/products"
+     }
+    },
+    {
+     "id": "s7",
+     "type": "cards",
+     "enabled": true,
+     "fields": {
+      "bg": "Light",
+      "style": "Numbered",
+      "eyebrow": "Why FFIL",
+      "title": "Why Choose Foster Feed Industries?",
+      "text": "We focus on what matters to a farm's bottom line: feed that performs the same every time, delivered through people who know the field.",
+      "image": "https://images.pexels.com/photos/9091822/pexels-photo-9091822.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "items": [
+       {
+        "t": "Quality Focus",
+        "d": "Commitment to quality across approved business and production processes."
+       },
+       {
+        "t": "Nutritional Focus",
+        "d": "Focus on animal nutrition and product information."
+       },
+       {
+        "t": "Business Partnership",
+        "d": "Building long-term relationships with dealers and business partners."
+       },
+       {
+        "t": "Customer Support",
+        "d": "Supporting customers through accessible communication."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s8",
+     "type": "steps",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Manufacturing & Quality",
+      "title": "Quality Begins with Every Step of Production",
+      "text": "From raw material intake to the sealed bag, each stage of our process is checked and recorded so every batch meets its formulation.",
+      "image": "https://images.pexels.com/photos/29519165/pexels-photo-29519165.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "image2": "https://images.pexels.com/photos/7230411/pexels-photo-7230411.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "image3": "https://images.pexels.com/photos/3735781/pexels-photo-3735781.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "items": [
+       {
+        "t": "Raw Material Selection",
+        "d": "Maize, soybean meal and other ingredients are sampled and tested on arrival."
+       },
+       {
+        "t": "Formulation & Mixing",
+        "d": "Least-cost formulation and precise batching for each feed type."
+       },
+       {
+        "t": "Conditioning & Pelleting",
+        "d": "Steam conditioning, pelleting or extrusion, then cooling and screening."
+       },
+       {
+        "t": "Testing & Packing",
+        "d": "Finished feed is tested, bagged, labelled and stored on pallets."
+       }
+      ],
+      "button": "Quality Assurance →",
+      "buttonLink": "/quality-assurance",
+      "button2": "Our Facilities",
+      "button2Link": "/facilities"
+     }
+    },
+    {
+     "id": "s9",
+     "type": "banner",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Partnership",
+      "title": "Growing Together for a Better Agricultural Future",
+      "text": "Explore business opportunities and connect with Foster Feed Industries Ltd.",
+      "image": "https://images.pexels.com/photos/35069664/pexels-photo-35069664.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "button": "Become a Dealer",
+      "buttonLink": "/contact?type=dealership",
+      "button2": "Contact Us",
+      "button2Link": "/contact"
+     }
+    },
+    {
+     "id": "s10",
+     "type": "gallery",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Facilities",
+      "title": "Inside Our Facilities",
+      "layout": "Mosaic",
+      "more": "View Facilities",
+      "moreLink": "/facilities",
+      "items": [
+       {
+        "url": "https://images.pexels.com/photos/3735781/pexels-photo-3735781.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "cap": "Sample analysis"
+       },
+       {
+        "url": "https://images.pexels.com/photos/8442281/pexels-photo-8442281.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "cap": "Quality laboratory"
+       },
+       {
+        "url": "https://images.pexels.com/photos/29519165/pexels-photo-29519165.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "cap": "Warehouse"
+       },
+       {
+        "url": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "cap": "Raw material testing"
+       },
+       {
+        "url": "https://images.pexels.com/photos/13947628/pexels-photo-13947628.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "cap": "Field visits"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s11",
+     "type": "news",
+     "enabled": true,
+     "fields": {
+      "bg": "Light",
+      "eyebrow": "Newsroom",
+      "title": "Latest News & Updates",
+      "limit": "3",
+      "more": "All News",
+      "moreLink": "/news"
+     }
+    },
+    {
+     "id": "s12",
+     "type": "cta",
+     "enabled": true,
+     "fields": {
+      "title": "Let's Build a Stronger Agricultural Future Together",
+      "text": "Connect with our team to explore products, partnerships and business opportunities.",
+      "button1": "Contact Our Team",
+      "button1Link": "/contact",
+      "button2": "Become a Dealer",
+      "button2Link": "/contact?type=dealership"
+     }
+    }
+   ]
+  },
+  {
+   "id": "about",
+   "title": "About Us",
+   "slug": "/about",
+   "status": "Published",
+   "updated": "2026-11-25",
+   "seoTitle": "About Us | Foster Feed Industries Ltd.",
+   "seoDesc": "",
+   "builtIn": true,
+   "system": false,
+   "sections": [
+    {
+     "id": "s13",
+     "type": "hero",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "About FFIL",
+      "title": "Feeding the Farms That Feed Bangladesh",
+      "desc": "Foster Feed Industries Ltd. is an animal-feed manufacturer serving poultry, fish and cattle farmers through a growing national dealer network.",
+      "media": "https://images.pexels.com/photos/13947628/pexels-photo-13947628.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "cta1": "",
+      "cta1Link": "",
+      "cta2": "",
+      "cta2Link": ""
+     }
+    },
+    {
+     "id": "s14",
+     "type": "textImage",
+     "enabled": true,
+     "fields": {
+      "bg": "White",
+      "eyebrow": "Who We Are",
+      "title": "A feed company built around the needs of farmers",
+      "text": "FFIL was founded to give Bangladeshi farmers access to reliable, well-formulated feed at a fair price. Today we produce 13 feeds across poultry, fish and cattle, supplied through more than 120 dealers in over 40 districts.\n\nOur team combines animal nutritionists, quality chemists, production engineers and field advisors. Together they make sure every bag that leaves our mill is consistent, traceable and backed by practical advice on the farm.",
+      "points": [],
+      "image": "https://images.pexels.com/photos/8442281/pexels-photo-8442281.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "image2": "https://images.pexels.com/photos/2321837/pexels-photo-2321837.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "imageStyle": "Rounded",
+      "badgeValue": "",
+      "badgeLabel": "",
+      "side": "Right",
+      "button": "",
+      "buttonLink": "",
+      "button2": "",
+      "button2Link": ""
+     }
+    },
+    {
+     "id": "s15",
+     "type": "stats",
+     "enabled": true,
+     "fields": {
+      "style": "Plain",
+      "items": [
+       {
+        "v": "2018",
+        "k": "Year established"
+       },
+       {
+        "v": "13",
+        "k": "Feed products"
+       },
+       {
+        "v": "120+",
+        "k": "Dealers & distributors"
+       },
+       {
+        "v": "250+",
+        "k": "Team members"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s16",
+     "type": "panels",
+     "enabled": true,
+     "fields": {
+      "items": [
+       {
+        "t": "Our Vision",
+        "d": "To be the most trusted name in animal nutrition in Bangladesh, helping every farm grow healthier animals and stronger incomes."
+       },
+       {
+        "t": "Our Mission",
+        "d": "To produce consistent, well-balanced feed, deliver it reliably through our partners, and support farmers with practical knowledge."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s17",
+     "type": "cards",
+     "enabled": true,
+     "fields": {
+      "bg": "White",
+      "style": "List",
+      "eyebrow": "Core Values",
+      "title": "What guides our work",
+      "text": "",
+      "image": "",
+      "items": [
+       {
+        "t": "Quality",
+        "d": "We test what we buy and what we make, and we do not cut corners on ingredients."
+       },
+       {
+        "t": "Integrity",
+        "d": "Honest labels, honest pricing and clear communication with partners."
+       },
+       {
+        "t": "Innovation",
+        "d": "Improving formulations as nutrition science and local conditions change."
+       },
+       {
+        "t": "Responsibility",
+        "d": "Safe workplaces, responsible sourcing and care for animal welfare."
+       },
+       {
+        "t": "Customer Commitment",
+        "d": "Listening to farmers and dealers, and acting on what we hear."
+       },
+       {
+        "t": "Sustainable Growth",
+        "d": "Growing alongside our partners for the long term."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s18",
+     "type": "timeline",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Our Journey",
+      "title": "Milestones",
+      "items": [
+       {
+        "y": "2018",
+        "t": "Company founded",
+        "d": "FFIL registered with head office in Mirpur DOHS, Dhaka."
+       },
+       {
+        "y": "2019",
+        "t": "First poultry feeds",
+        "d": "Broiler and layer feeds launched through 20 dealers."
+       },
+       {
+        "y": "2021",
+        "t": "Quality laboratory",
+        "d": "In-house lab set up for raw material and feed testing."
+       },
+       {
+        "y": "2023",
+        "t": "Fish feed line",
+        "d": "Extruded floating fish feeds added to the range."
+       },
+       {
+        "y": "2025",
+        "t": "Cattle feed range",
+        "d": "Dairy, fattening and calf feeds introduced."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s19",
+     "type": "textImage",
+     "enabled": true,
+     "fields": {
+      "bg": "White",
+      "eyebrow": "Infrastructure",
+      "title": "A modern mill, laboratory and warehouse",
+      "text": "Our production site combines automated batching, pelleting and extrusion lines with an in-house quality laboratory and covered warehousing for raw materials and finished feed.",
+      "points": [],
+      "image": "https://images.pexels.com/photos/29519165/pexels-photo-29519165.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "image2": "",
+      "imageStyle": "Rounded",
+      "badgeValue": "",
+      "badgeLabel": "",
+      "side": "Left",
+      "button": "Explore Facilities →",
+      "buttonLink": "/facilities",
+      "button2": "Quality Assurance",
+      "button2Link": "/quality-assurance"
+     }
+    },
+    {
+     "id": "s20",
+     "type": "cta",
+     "enabled": true,
+     "fields": {
+      "title": "Let's Build a Stronger Agricultural Future Together",
+      "text": "Connect with our team to explore products, partnerships and business opportunities.",
+      "button1": "Contact Our Team",
+      "button1Link": "/contact",
+      "button2": "Become a Dealer",
+      "button2Link": "/contact?type=dealership"
+     }
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": "Products",
+   "slug": "/products",
+   "status": "Published",
+   "updated": "2026-11-22",
+   "seoTitle": "Products | Foster Feed Industries Ltd.",
+   "seoDesc": "",
+   "builtIn": true,
+   "system": true,
+   "sections": [
+    {
+     "id": "s21",
+     "type": "hero",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Product Catalogue",
+      "title": "Feed Solutions for Every Stage",
+      "desc": "Browse FFIL poultry, fish and cattle feeds. Filter by category, search by name, and open any product for nutrition and feeding details.",
+      "media": "https://images.pexels.com/photos/2253583/pexels-photo-2253583.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "cta1": "",
+      "cta1Link": "",
+      "cta2": "",
+      "cta2Link": ""
+     }
+    },
+    {
+     "id": "s22",
+     "type": "catalogue",
+     "enabled": true,
+     "fields": {
+      "perPage": "9"
+     }
+    },
+    {
+     "id": "s23",
+     "type": "categoryLinks",
+     "enabled": true,
+     "fields": {}
+    },
+    {
+     "id": "s24",
+     "type": "cta",
+     "enabled": true,
+     "fields": {
+      "title": "Need help choosing the right feed?",
+      "text": "Our technical team can recommend feeds for your species, stage and production goals.",
+      "button1": "Contact Our Team",
+      "button1Link": "/contact",
+      "button2": "Become a Dealer",
+      "button2Link": "/contact?type=dealership"
+     }
+    }
+   ],
+   "note": "Product cards are generated from the catalogue."
+  },
+  {
+   "id": "quality",
+   "title": "Quality Assurance",
+   "slug": "/quality-assurance",
+   "status": "Published",
+   "updated": "2026-11-21",
+   "seoTitle": "Quality Assurance | Foster Feed Industries Ltd.",
+   "seoDesc": "",
+   "builtIn": true,
+   "system": false,
+   "sections": [
+    {
+     "id": "s25",
+     "type": "hero",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Quality Assurance",
+      "title": "Quality Checked at Every Step",
+      "desc": "From raw material intake to the sealed bag, FFIL tests, records and controls each stage of feed production.",
+      "media": "https://images.pexels.com/photos/8533040/pexels-photo-8533040.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "cta1": "",
+      "cta1Link": "",
+      "cta2": "",
+      "cta2Link": ""
+     }
+    },
+    {
+     "id": "s26",
+     "type": "intro",
+     "enabled": true,
+     "fields": {
+      "bg": "White",
+      "eyebrow": "Our Commitment",
+      "title": "Consistent feed starts with a controlled process",
+      "text": "Feed quality directly affects animal health, growth and farm income. That is why every FFIL product follows a documented quality plan covering suppliers, ingredients, processing, laboratory analysis, packaging and storage.\n\nEach batch is traceable from the bag code back to the raw materials and production record."
+     }
+    },
+    {
+     "id": "s27",
+     "type": "stages",
+     "enabled": true,
+     "fields": {
+      "items": [
+       {
+        "t": "Raw Material Quality",
+        "img": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "d": "Every delivery of maize, soybean meal, rice polish, fish meal and other ingredients is sampled and checked before it is accepted into the store.",
+        "points": "Approved supplier list and supplier evaluation\nMoisture, protein and visual checks on arrival\nRejected lots recorded and returned"
+       },
+       {
+        "t": "Production Quality Control",
+        "img": "https://images.pexels.com/photos/8442281/pexels-photo-8442281.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "d": "Formulations are issued by the nutrition team and batched by weight. Operators record conditioning temperature, pellet quality and cooling for every run.",
+        "points": "Calibrated scales and batching records\nConditioning and pellet durability checks\nLine clearance between product changes"
+       },
+       {
+        "t": "Laboratory Testing",
+        "img": "https://images.pexels.com/photos/7230411/pexels-photo-7230411.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "d": "Our in-house laboratory analyses raw materials and finished feed against specification before release for dispatch.",
+        "points": "Proximate analysis on every batch\nRetention samples kept for each batch\nExternal lab verification on a fixed schedule"
+       },
+       {
+        "t": "Packaging & Storage",
+        "img": "https://images.pexels.com/photos/29519165/pexels-photo-29519165.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "d": "Feed is packed in laminated woven bags with batch code and manufacture date, then stored on pallets in covered, ventilated warehouses.",
+        "points": "Batch-coded, sealed bags\nFirst-in, first-out stock rotation\nPest control and humidity monitoring"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s28",
+     "type": "cards",
+     "enabled": true,
+     "fields": {
+      "bg": "Navy",
+      "style": "Simple",
+      "eyebrow": "Laboratory Testing",
+      "title": "What our laboratory tests",
+      "text": "",
+      "image": "",
+      "items": [
+       {
+        "t": "Moisture",
+        "d": "Controls shelf life and mould risk."
+       },
+       {
+        "t": "Crude Protein",
+        "d": "Verifies protein meets formulation."
+       },
+       {
+        "t": "Crude Fat",
+        "d": "Confirms energy content and oil quality."
+       },
+       {
+        "t": "Crude Fibre",
+        "d": "Checks digestibility limits."
+       },
+       {
+        "t": "Ash & Minerals",
+        "d": "Calcium and phosphorus levels."
+       },
+       {
+        "t": "Pellet Durability",
+        "d": "Measures fines and pellet strength."
+       },
+       {
+        "t": "Aflatoxin Screening",
+        "d": "Screens grains for mycotoxins."
+       },
+       {
+        "t": "Water Stability",
+        "d": "For floating and sinking fish feeds."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s29",
+     "type": "cards",
+     "enabled": true,
+     "fields": {
+      "bg": "White",
+      "style": "Documents",
+      "eyebrow": "Certifications",
+      "title": "Licences & certificates",
+      "text": "Certificates are shown here once official documents are supplied and verified.",
+      "image": "",
+      "items": [
+       {
+        "t": "Feed Manufacturing Licence",
+        "d": "Awaiting document"
+       },
+       {
+        "t": "Trade Licence",
+        "d": "Awaiting document"
+       },
+       {
+        "t": "Quality Management Certificate",
+        "d": "Awaiting document"
+       },
+       {
+        "t": "Product Registration",
+        "d": "Awaiting document"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s30",
+     "type": "cta",
+     "enabled": true,
+     "fields": {
+      "title": "Have a question about our quality process?",
+      "text": "Our quality team can share product analysis and answer technical questions.",
+      "button1": "Contact Our Team",
+      "button1Link": "/contact",
+      "button2": "Become a Dealer",
+      "button2Link": "/contact?type=dealership"
+     }
+    }
+   ]
+  },
+  {
+   "id": "facilities",
+   "title": "Facilities",
+   "slug": "/facilities",
+   "status": "Published",
+   "updated": "2026-11-24",
+   "seoTitle": "Facilities | Foster Feed Industries Ltd.",
+   "seoDesc": "",
+   "builtIn": true,
+   "system": false,
+   "sections": [
+    {
+     "id": "s31",
+     "type": "hero",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Facilities & Manufacturing",
+      "title": "Where FFIL Feed Is Made",
+      "desc": "An integrated site with raw material stores, automated production lines, a quality laboratory and finished-goods warehousing.",
+      "media": "https://images.pexels.com/photos/7230411/pexels-photo-7230411.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "cta1": "",
+      "cta1Link": "",
+      "cta2": "",
+      "cta2Link": ""
+     }
+    },
+    {
+     "id": "s32",
+     "type": "intro",
+     "enabled": true,
+     "fields": {
+      "bg": "White",
+      "eyebrow": "Manufacturing Overview",
+      "title": "Built for consistent, high-volume feed production",
+      "text": "Our mill runs separate lines for pelleted poultry and cattle feed and extruded fish feed. Automated batching, steam conditioning and controlled cooling help every product reach the same specification, shift after shift."
+     }
+    },
+    {
+     "id": "s33",
+     "type": "stats",
+     "enabled": true,
+     "fields": {
+      "style": "Plain",
+      "items": [
+       {
+        "v": "3",
+        "k": "Production lines"
+       },
+       {
+        "v": "20 t/h",
+        "k": "Combined capacity"
+       },
+       {
+        "v": "8,000 t",
+        "k": "Storage capacity"
+       },
+       {
+        "v": "24/6",
+        "k": "Operating schedule"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s34",
+     "type": "cards",
+     "enabled": true,
+     "fields": {
+      "bg": "Light",
+      "style": "Steps",
+      "eyebrow": "Production Workflow",
+      "title": "From grain to bag in six stages",
+      "text": "",
+      "image": "",
+      "items": [
+       {
+        "t": "Intake",
+        "d": "Raw materials weighed, sampled and stored."
+       },
+       {
+        "t": "Grinding",
+        "d": "Grains ground to the target particle size."
+       },
+       {
+        "t": "Batching & Mixing",
+        "d": "Ingredients dosed by weight and mixed."
+       },
+       {
+        "t": "Conditioning",
+        "d": "Steam conditioning before pelleting or extrusion."
+       },
+       {
+        "t": "Cooling & Screening",
+        "d": "Pellets cooled, dried and fines removed."
+       },
+       {
+        "t": "Packing",
+        "d": "Bagged, coded, stitched and palletised."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s35",
+     "type": "specs",
+     "enabled": true,
+     "fields": {
+      "bg": "White",
+      "eyebrow": "Machinery & Equipment",
+      "title": "Equipment we rely on",
+      "image": "https://images.pexels.com/photos/3735781/pexels-photo-3735781.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "side": "Left",
+      "items": [
+       {
+        "t": "Hammer mills",
+        "d": "Fine grinding of grains"
+       },
+       {
+        "t": "Batch mixers",
+        "d": "Horizontal ribbon mixers"
+       },
+       {
+        "t": "Pellet mills",
+        "d": "Poultry and cattle feed"
+       },
+       {
+        "t": "Twin-screw extruder",
+        "d": "Floating fish feed"
+       },
+       {
+        "t": "Counter-flow coolers",
+        "d": "Pellet cooling and drying"
+       },
+       {
+        "t": "Automatic bagging",
+        "d": "Weighing and stitching"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s36",
+     "type": "gallery",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "",
+      "title": "Factory Gallery",
+      "layout": "Grid",
+      "more": "",
+      "moreLink": "",
+      "items": [
+       {
+        "url": "https://images.pexels.com/photos/8533040/pexels-photo-8533040.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "cap": "Lab analysis"
+       },
+       {
+        "url": "https://images.pexels.com/photos/7230411/pexels-photo-7230411.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "cap": "Laboratory"
+       },
+       {
+        "url": "https://images.pexels.com/photos/29519165/pexels-photo-29519165.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "cap": "Packed feed"
+       },
+       {
+        "url": "https://images.pexels.com/photos/8442281/pexels-photo-8442281.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "cap": "Quality team"
+       },
+       {
+        "url": "https://images.pexels.com/photos/3735781/pexels-photo-3735781.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "cap": "Sample analysis"
+       },
+       {
+        "url": "https://images.pexels.com/photos/13947628/pexels-photo-13947628.jpeg?auto=compress&cs=tinysrgb&w=1400",
+        "cap": "Field operations"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s37",
+     "type": "textImage",
+     "enabled": true,
+     "fields": {
+      "bg": "Navy",
+      "eyebrow": "Warehouse & Storage",
+      "title": "Covered storage for safe, fresh stock",
+      "text": "Raw materials and finished feed are kept in separate covered warehouses on raised pallets, with stock rotated first-in, first-out and dispatched by covered truck to dealers.",
+      "points": [],
+      "image": "https://images.pexels.com/photos/29519165/pexels-photo-29519165.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "image2": "",
+      "imageStyle": "Rounded",
+      "badgeValue": "",
+      "badgeLabel": "",
+      "side": "Right",
+      "button": "",
+      "buttonLink": "",
+      "button2": "",
+      "button2Link": ""
+     }
+    },
+    {
+     "id": "s38",
+     "type": "cta",
+     "enabled": true,
+     "fields": {
+      "title": "Arrange a facility visit",
+      "text": "Dealers and business partners are welcome to visit our mill. Contact us to schedule a tour.",
+      "button1": "Contact Our Team",
+      "button1Link": "/contact",
+      "button2": "Become a Dealer",
+      "button2Link": "/contact?type=dealership"
+     }
+    }
+   ]
+  },
+  {
+   "id": "farmer-support",
+   "title": "Farmer Support",
+   "slug": "/farmer-support",
+   "status": "Published",
+   "updated": "2026-11-22",
+   "seoTitle": "Farmer Support | Foster Feed Industries Ltd.",
+   "seoDesc": "",
+   "builtIn": true,
+   "system": false,
+   "sections": [
+    {
+     "id": "s39",
+     "type": "hero",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Farmer Support",
+      "title": "Practical Help for Every Farm",
+      "desc": "Find the right feed, download farming guides, and talk to our technical advisors about your flock, pond or herd.",
+      "media": "https://images.pexels.com/photos/13839277/pexels-photo-13839277.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "cta1": "",
+      "cta1Link": "",
+      "cta2": "",
+      "cta2Link": ""
+     }
+    },
+    {
+     "id": "s40",
+     "type": "feedGuide",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Product Selection Guide",
+      "title": "Which feed does my farm need?",
+      "text": "Choose your animal to see the recommended FFIL feed for each stage."
+     }
+    },
+    {
+     "id": "s41",
+     "type": "resources",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Farming Resources",
+      "title": "Guides & downloads",
+      "items": [
+       {
+        "tag": "Poultry",
+        "t": "Broiler brooding and feeding guide",
+        "img": "https://images.pexels.com/photos/2253583/pexels-photo-2253583.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "file": ""
+       },
+       {
+        "tag": "Fish",
+        "t": "Pond preparation and feeding schedule",
+        "img": "https://images.pexels.com/photos/7509420/pexels-photo-7509420.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "file": ""
+       },
+       {
+        "tag": "Cattle",
+        "t": "Concentrate feeding for small dairy farms",
+        "img": "https://images.pexels.com/photos/11357090/pexels-photo-11357090.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "file": ""
+       },
+       {
+        "tag": "General",
+        "t": "Safe feed storage on the farm",
+        "img": "https://images.pexels.com/photos/29519165/pexels-photo-29519165.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "file": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "s42",
+     "type": "faq",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "FAQ",
+      "title": "Frequently asked questions",
+      "text": "Can't find your answer? Call our support line and speak to a technical advisor.",
+      "items": [
+       {
+        "q": "How can I find product information?",
+        "a": "Browse the Products page by category, or open any product to see its form, stage, pack sizes, nutritional information and feeding guidelines. You can also request a product sheet from our team."
+       },
+       {
+        "q": "How can I become a dealer?",
+        "a": "Fill in the dealership enquiry on the Contact page or call +88 01714-183 683. Our sales team will contact you to discuss your area, storage and requirements."
+       },
+       {
+        "q": "Where can I buy FFIL feed?",
+        "a": "FFIL feed is sold through authorised dealers. Call our office and we will connect you with the nearest dealer."
+       },
+       {
+        "q": "Which feed is right for my farm?",
+        "a": "It depends on species, age and production goal. Use the product selection guide on this page or talk to our technical advisors for a recommendation."
+       },
+       {
+        "q": "How should feed bags be stored?",
+        "a": "Keep bags on pallets in a cool, dry and well-ventilated place, away from direct sunlight and moisture. Use older stock first."
+       },
+       {
+        "q": "How can I contact the company?",
+        "a": "Call +88 01714-183 683, email fosterfeed26.bd@gmail.com, or visit our office at House 1194, Main Road, Avenue 11, Mirpur DOHS, Dhaka."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s43",
+     "type": "support",
+     "enabled": true,
+     "fields": {
+      "phoneLabel": "Support hotline",
+      "emailLabel": "Email support",
+      "emailNote": "Reply within one working day",
+      "visitLabel": "Farm visit request",
+      "visitTitle": "Book a technical advisor",
+      "visitNote": "Available in selected districts →",
+      "visitLink": "/contact?subject=Farm%20visit%20request"
+     }
+    },
+    {
+     "id": "s44",
+     "type": "cta",
+     "enabled": true,
+     "fields": {
+      "title": "Let's Build a Stronger Agricultural Future Together",
+      "text": "Connect with our team to explore products, partnerships and business opportunities.",
+      "button1": "Contact Our Team",
+      "button1Link": "/contact",
+      "button2": "Become a Dealer",
+      "button2Link": "/contact?type=dealership"
+     }
+    }
+   ]
+  },
+  {
+   "id": "news",
+   "title": "News & Updates",
+   "slug": "/news",
+   "status": "Published",
+   "updated": "2026-11-24",
+   "seoTitle": "News & Updates | Foster Feed Industries Ltd.",
+   "seoDesc": "",
+   "builtIn": true,
+   "system": true,
+   "sections": [
+    {
+     "id": "s45",
+     "type": "newsIndex",
+     "enabled": true,
+     "fields": {
+      "title": "News & Updates",
+      "desc": "Company announcements, product launches, quality updates and farmer programmes from Foster Feed Industries Ltd.",
+      "perPage": "6"
+     }
+    },
+    {
+     "id": "s46",
+     "type": "cta",
+     "enabled": true,
+     "fields": {
+      "title": "Let's Build a Stronger Agricultural Future Together",
+      "text": "Connect with our team to explore products, partnerships and business opportunities.",
+      "button1": "Contact Our Team",
+      "button1Link": "/contact",
+      "button2": "Become a Dealer",
+      "button2Link": "/contact?type=dealership"
+     }
+    }
+   ],
+   "note": "Articles are managed under News & Updates."
+  },
+  {
+   "id": "contact",
+   "title": "Contact Us",
+   "slug": "/contact",
+   "status": "Published",
+   "updated": "2026-11-21",
+   "seoTitle": "Contact Us | Foster Feed Industries Ltd.",
+   "seoDesc": "",
+   "builtIn": true,
+   "system": false,
+   "sections": [
+    {
+     "id": "s47",
+     "type": "hero",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Contact Us",
+      "title": "Let's Talk About Your Feed Needs",
+      "desc": "Reach our team for product information, dealership, distribution partnerships or general enquiries.",
+      "media": "https://images.pexels.com/photos/35069664/pexels-photo-35069664.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "cta1": "",
+      "cta1Link": "",
+      "cta2": "",
+      "cta2Link": ""
+     }
+    },
+    {
+     "id": "s48",
+     "type": "contactCards",
+     "enabled": true,
+     "fields": {
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "emailNote": "Reply within one working day",
+      "officeLabel": "Head Office"
+     }
+    },
+    {
+     "id": "s49",
+     "type": "contact",
+     "enabled": true,
+     "fields": {
+      "title": "Send us a message",
+      "address": "House 1194, Main Road, Avenue 11, Mirpur DOHS, Dhaka",
+      "followTitle": "Follow FFIL",
+      "followText": "Product news, farmer programmes and company updates."
+     }
+    },
+    {
+     "id": "s50",
+     "type": "cta",
+     "enabled": true,
+     "fields": {
+      "title": "Interested in becoming an FFIL dealer?",
+      "text": "Join our growing dealer network and bring quality feed to farmers in your area.",
+      "button1": "Contact Our Team",
+      "button1Link": "/contact",
+      "button2": "Become a Dealer",
+      "button2Link": "/contact?type=dealership"
+     }
+    }
+   ]
+  },
+  {
+   "id": "privacy",
+   "title": "Privacy Policy",
+   "slug": "/privacy-policy",
+   "status": "Published",
+   "updated": "2026-11-21",
+   "seoTitle": "Privacy Policy | Foster Feed Industries Ltd.",
+   "seoDesc": "",
+   "builtIn": true,
+   "system": false,
+   "sections": [
+    {
+     "id": "s51",
+     "type": "pageHeader",
+     "enabled": true,
+     "fields": {
+      "title": "Privacy Policy",
+      "note": "Last updated: 1 November 2026"
+     }
+    },
+    {
+     "id": "s52",
+     "type": "richText",
+     "enabled": true,
+     "fields": {
+      "title": "",
+      "body": "Foster Feed Industries Ltd. (\"FFIL\", \"we\") respects your privacy. This policy explains what information we collect through this website and how we use it.\n\n## 1. Information we collect\n\nWhen you submit a contact, product enquiry or order form, we collect the details you provide, such as your name, phone number, email address and delivery address.\n\n## 2. How we use it\n\nWe use your information to respond to enquiries, process orders and dealership applications, and improve our products and services. We do not sell your personal data.\n\n## 3. Data retention\n\nEnquiry data is kept for up to 24 months. Order records are kept as required by law.\n\n## 4. Your rights\n\nYou may request access to, correction of, or deletion of your personal data at any time by emailing fosterfeed26.bd@gmail.com.\n\n## 5. Contact\n\nFoster Feed Industries Ltd., House: 1194, Main Road, Avenue: 11, Mirpur DOHS, Dhaka. Phone: +88 01714-183 683."
+     }
+    }
+   ]
+  },
+  {
+   "id": "terms",
+   "title": "Terms & Conditions",
+   "slug": "/terms",
+   "status": "Published",
+   "updated": "2026-11-25",
+   "seoTitle": "Terms & Conditions | Foster Feed Industries Ltd.",
+   "seoDesc": "",
+   "builtIn": true,
+   "system": false,
+   "sections": [
+    {
+     "id": "s53",
+     "type": "pageHeader",
+     "enabled": true,
+     "fields": {
+      "title": "Terms & Conditions",
+      "note": "Last updated: 1 November 2026"
+     }
+    },
+    {
+     "id": "s54",
+     "type": "richText",
+     "enabled": true,
+     "fields": {
+      "title": "",
+      "body": "By using this website you agree to the following terms. Please read them carefully.\n\n## 1. Website content\n\nProduct information, nutritional values and feeding guidelines are provided for general guidance. Results on the farm depend on management, health and environment. Consult an FFIL advisor for specific recommendations.\n\n## 2. Intellectual property\n\nThe FFIL name, logo, text and images on this website belong to Foster Feed Industries Ltd. and may not be reused without written permission.\n\n## 3. Orders and pricing\n\nThis website does not process orders. Prices, availability and dealership terms are confirmed directly by our sales team.\n\n## 4. Limitation of liability\n\nFFIL is not liable for losses arising from use of website information without professional advice.\n\n## 5. Governing law\n\nThese terms are governed by the laws of Bangladesh."
+     }
+    }
+   ]
+  },
+  {
+   "id": "order",
+   "title": "Order / Checkout",
+   "slug": "/order",
+   "status": "Published",
+   "updated": "2026-11-25",
+   "seoTitle": "Order / Checkout | Foster Feed Industries Ltd.",
+   "seoDesc": "",
+   "builtIn": true,
+   "system": true,
+   "sections": [],
+   "note": "Checkout is generated by the ordering system. Delivery fees and payment methods are set in Settings → Ordering & Payments; districts in Settings → Site content."
+  },
+  {
+   "id": "not-found",
+   "title": "404 Page",
+   "slug": "/404",
+   "status": "Published",
+   "updated": "2026-11-23",
+   "seoTitle": "404 Page | Foster Feed Industries Ltd.",
+   "seoDesc": "",
+   "builtIn": true,
+   "system": true,
+   "sections": [
+    {
+     "id": "s55",
+     "type": "richText",
+     "enabled": true,
+     "fields": {
+      "title": "This page has wandered off the farm",
+      "body": "The page you're looking for doesn't exist or has been moved. Try one of these instead."
+     }
+    }
+   ],
+   "note": "Shown when a link does not exist. Only the heading and text are used."
+  }
+ ],
+ "menu": [
+  "home",
+  "about",
+  "products",
+  "quality",
+  "facilities",
+  "farmer-support",
+  "news",
+  "contact"
+ ],
+ "settings": {
+  "content": {
+   "brand1": "Foster Feed",
+   "brand2": "Industries Ltd.",
+   "headerButton": "Become a Dealer",
+   "headerButtonLink": "/contact?type=dealership",
+   "footerText": "Foster Feed Industries Ltd. produces poultry, fish and cattle feed for farmers, dealers and distributors across Bangladesh.",
+   "footerTitle1": "Quick Links",
+   "footerLinks1": [
+    {
+     "label": "Home",
+     "to": "/"
+    },
+    {
+     "label": "About Us",
+     "to": "/about"
+    },
+    {
+     "label": "Products",
+     "to": "/products"
+    },
+    {
+     "label": "Quality Assurance",
+     "to": "/quality-assurance"
+    },
+    {
+     "label": "Facilities",
+     "to": "/facilities"
+    }
+   ],
+   "footerTitle2": "Important Links",
+   "footerLinks2": [
+    {
+     "label": "Farmer Support",
+     "to": "/farmer-support"
+    },
+    {
+     "label": "News & Updates",
+     "to": "/news"
+    },
+    {
+     "label": "Contact Us",
+     "to": "/contact"
+    }
+   ],
+   "legalLinks": [
+    {
+     "label": "Privacy Policy",
+     "to": "/privacy-policy"
+    },
+    {
+     "label": "Terms & Conditions",
+     "to": "/terms"
+    }
+   ],
+   "perks": [
+    "Delivery in 2–4 working days",
+    "Bulk & dealer pricing on request"
+   ],
+   "productNote": "Each batch is mixed to a fixed formulation and checked in our laboratory before packing, so farmers get the same feed quality from every bag.",
+   "usageNote": "For best results, provide clean drinking water at all times, follow the feeding guidelines below and store bags in a cool, dry place.",
+   "analysisNote": "Typical analysis on an as-fed basis.",
+   "feedingNote": "Amounts are per animal per day unless stated. Adjust for breed, climate and body condition, and consult an FFIL technical advisor for farm-specific programmes.",
+   "productCtaTitle": "Interested in stocking FFIL feed?",
+   "productCtaText": "Talk to our sales team about dealership, distribution and bulk orders.",
+   "categoryCtaTitle": "Looking for a dealer near you?",
+   "categoryCtaText": "Contact our sales team for prices, stock availability and dealer locations.",
+   "newsAuthor": "FFIL Communications",
+   "newsAuthorNote": "Foster Feed Industries Ltd.",
+   "districts": [
+    "Dhaka",
+    "Gazipur",
+    "Narayanganj",
+    "Mymensingh",
+    "Tangail",
+    "Bogura",
+    "Rajshahi",
+    "Rangpur",
+    "Dinajpur",
+    "Pabna",
+    "Sirajganj",
+    "Jessore",
+    "Khulna",
+    "Kushtia",
+    "Barishal",
+    "Cumilla",
+    "Chattogram",
+    "Sylhet",
+    "Noakhali",
+    "Feni"
+   ],
+   "inquiryTypes": [
+    "Product Information",
+    "Dealership",
+    "Distribution Partnership",
+    "General Inquiry",
+    "Other"
+   ],
+   "newsCategories": [
+    "Company",
+    "Products",
+    "Quality",
+    "Events",
+    "Farmer Support"
+   ]
+  },
+  "company": {
+   "name": "Foster Feed Industries Ltd.",
+   "short": "FFIL",
+   "phone": "+88 01714-183 683",
+   "email": "fosterfeed26.bd@gmail.com",
+   "address": "House: 1194, Main Road, Avenue: 11, Mirpur DOHS, Dhaka.",
+   "hours": "Sat – Thu, 9:00 am – 6:00 pm",
+   "facebook": "https://facebook.com/fosterfeed",
+   "linkedin": "",
+   "youtube": "",
+   "logo": ""
+  },
+  "order": {
+   "enabled": true,
+   "fee": 600,
+   "free": 20000,
+   "cod": true,
+   "bkash": true,
+   "bank": true,
+   "prefix": "FF-"
+  },
+  "notify": {
+   "newOrder": true,
+   "newEnquiry": true,
+   "dealerApp": true,
+   "lowStock": true,
+   "sms": false,
+   "lowStockAt": 50,
+   "email": "fosterfeed26.bd@gmail.com"
+  }
+ },
+ "media": [
+  {
+   "id": "poultry",
+   "name": "poultry.jpg",
+   "url": "https://images.pexels.com/photos/26625882/pexels-photo-26625882.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "462 KB"
+  },
+  {
+   "id": "poultry2",
+   "name": "poultry2.jpg",
+   "url": "https://images.pexels.com/photos/2253583/pexels-photo-2253583.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "563 KB"
+  },
+  {
+   "id": "fish",
+   "name": "fish.jpg",
+   "url": "https://images.pexels.com/photos/7509420/pexels-photo-7509420.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "400 KB"
+  },
+  {
+   "id": "fish2",
+   "name": "fish2.jpg",
+   "url": "https://images.pexels.com/photos/9890560/pexels-photo-9890560.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "340 KB"
+  },
+  {
+   "id": "cattle",
+   "name": "cattle.jpg",
+   "url": "https://images.pexels.com/photos/11357090/pexels-photo-11357090.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "470 KB"
+  },
+  {
+   "id": "factory",
+   "name": "factory.jpg",
+   "url": "https://images.pexels.com/photos/29519165/pexels-photo-29519165.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "545 KB"
+  },
+  {
+   "id": "warehouse",
+   "name": "warehouse.jpg",
+   "url": "https://images.pexels.com/photos/29519165/pexels-photo-29519165.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "545 KB"
+  },
+  {
+   "id": "lab1",
+   "name": "lab1.jpg",
+   "url": "https://images.pexels.com/photos/3735781/pexels-photo-3735781.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "361 KB"
+  },
+  {
+   "id": "lab2",
+   "name": "lab2.jpg",
+   "url": "https://images.pexels.com/photos/8533040/pexels-photo-8533040.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "420 KB"
+  },
+  {
+   "id": "lab3",
+   "name": "lab3.jpg",
+   "url": "https://images.pexels.com/photos/7230411/pexels-photo-7230411.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "191 KB"
+  },
+  {
+   "id": "lab4",
+   "name": "lab4.jpg",
+   "url": "https://images.pexels.com/photos/8442281/pexels-photo-8442281.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "461 KB"
+  },
+  {
+   "id": "lab5",
+   "name": "lab5.jpg",
+   "url": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "349 KB"
+  },
+  {
+   "id": "farm1",
+   "name": "farm1.jpg",
+   "url": "https://images.pexels.com/photos/35069664/pexels-photo-35069664.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "244 KB"
+  },
+  {
+   "id": "farm2",
+   "name": "farm2.jpg",
+   "url": "https://images.pexels.com/photos/36176037/pexels-photo-36176037.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "217 KB"
+  },
+  {
+   "id": "farm3",
+   "name": "farm3.jpg",
+   "url": "https://images.pexels.com/photos/9091822/pexels-photo-9091822.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "402 KB"
+  },
+  {
+   "id": "farm4",
+   "name": "farm4.jpg",
+   "url": "https://images.pexels.com/photos/13947628/pexels-photo-13947628.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "208 KB"
+  },
+  {
+   "id": "farm5",
+   "name": "farm5.jpg",
+   "url": "https://images.pexels.com/photos/13839277/pexels-photo-13839277.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "257 KB"
+  },
+  {
+   "id": "farm6",
+   "name": "farm6.jpg",
+   "url": "https://images.pexels.com/photos/2321837/pexels-photo-2321837.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "size": "417 KB"
+  }
+ ]
+}

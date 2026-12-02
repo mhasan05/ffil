@@ -1,0 +1,1072 @@
+{
+ "orders": [
+  {
+   "no": "FF-2648210",
+   "name": "Rahim Uddin",
+   "phone": "01710000000",
+   "district": "Bogura",
+   "address": "Village Road 3, Upazila Sadar",
+   "type": "Dealer",
+   "items": [
+    {
+     "id": "broiler-starter",
+     "name": "Broiler Starter",
+     "pack": "50 kg",
+     "qty": 2,
+     "price": 3500
+    }
+   ],
+   "sub": 7000,
+   "fee": 600,
+   "total": 7600,
+   "pay": "Cash on Delivery",
+   "status": "Pending",
+   "date": "2026-11-25",
+   "note": "Please deliver before 10 am.",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "no": "FF-2648173",
+   "name": "Karim Ahmed",
+   "phone": "01713917331",
+   "district": "Gazipur",
+   "address": "Village Road 4, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "layer-grower",
+     "name": "Layer Grower",
+     "pack": "50 kg",
+     "qty": 9,
+     "price": 3350
+    },
+    {
+     "id": "fish-starter",
+     "name": "Floating Fish Starter",
+     "pack": "25 kg",
+     "qty": 16,
+     "price": 1780
+    }
+   ],
+   "sub": 58630,
+   "fee": 0,
+   "total": 58630,
+   "pay": "bKash / Nagad",
+   "status": "Confirmed",
+   "date": "2026-11-24",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "no": "FF-2648136",
+   "name": "Shahana Begum",
+   "phone": "01717834662",
+   "district": "Mymensingh",
+   "address": "Village Road 5, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "fish-nursery",
+     "name": "Fish Nursery",
+     "pack": "25 kg",
+     "qty": 16,
+     "price": 1780
+    }
+   ],
+   "sub": 28480,
+   "fee": 0,
+   "total": 28480,
+   "pay": "Bank Transfer",
+   "status": "Dispatched",
+   "date": "2026-11-23",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "no": "FF-2648099",
+   "name": "Abdul Malek",
+   "phone": "01721751993",
+   "district": "Rajshahi",
+   "address": "Village Road 6, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "pangas-feed",
+     "name": "Pangas Sinking Feed",
+     "pack": "25 kg",
+     "qty": 5,
+     "price": 1830
+    },
+    {
+     "id": "layer-production",
+     "name": "Layer Production",
+     "pack": "50 kg",
+     "qty": 12,
+     "price": 3400
+    }
+   ],
+   "sub": 49950,
+   "fee": 0,
+   "total": 49950,
+   "pay": "Cash on Delivery",
+   "status": "Delivered",
+   "date": "2026-11-22",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "no": "FF-2648062",
+   "name": "Nasir Hossain",
+   "phone": "01725669324",
+   "district": "Jessore",
+   "address": "Village Road 7, Upazila Sadar",
+   "type": "Dealer",
+   "items": [
+    {
+     "id": "calf-starter",
+     "name": "Calf Starter",
+     "pack": "25 kg",
+     "qty": 12,
+     "price": 1280
+    }
+   ],
+   "sub": 15360,
+   "fee": 600,
+   "total": 15960,
+   "pay": "bKash / Nagad",
+   "status": "Delivered",
+   "date": "2026-11-20",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "no": "FF-2648025",
+   "name": "Farzana Akter",
+   "phone": "01729586655",
+   "district": "Tangail",
+   "address": "Village Road 8, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "broiler-finisher",
+     "name": "Broiler Finisher",
+     "pack": "50 kg",
+     "qty": 19,
+     "price": 3400
+    },
+    {
+     "id": "broiler-grower",
+     "name": "Broiler Grower",
+     "pack": "50 kg",
+     "qty": 8,
+     "price": 3600
+    }
+   ],
+   "sub": 93400,
+   "fee": 0,
+   "total": 93400,
+   "pay": "Bank Transfer",
+   "status": "Pending",
+   "date": "2026-11-19",
+   "note": "Please deliver before 10 am.",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647988",
+   "name": "Jamal Sheikh",
+   "phone": "01733503986",
+   "district": "Dinajpur",
+   "address": "Village Road 9, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "sonali-feed",
+     "name": "Sonali Grower",
+     "pack": "50 kg",
+     "qty": 8,
+     "price": 3450
+    }
+   ],
+   "sub": 27600,
+   "fee": 0,
+   "total": 27600,
+   "pay": "Cash on Delivery",
+   "status": "Delivered",
+   "date": "2026-11-18",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647951",
+   "name": "Rubel Mia",
+   "phone": "01737421317",
+   "district": "Cumilla",
+   "address": "Village Road 10, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "fish-grower",
+     "name": "Floating Fish Grower",
+     "pack": "25 kg",
+     "qty": 15,
+     "price": 1830
+    },
+    {
+     "id": "fattening-feed",
+     "name": "Cattle Fattening Feed",
+     "pack": "50 kg",
+     "qty": 4,
+     "price": 2800
+    }
+   ],
+   "sub": 38650,
+   "fee": 0,
+   "total": 38650,
+   "pay": "bKash / Nagad",
+   "status": "Cancelled",
+   "date": "2026-11-16",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-16"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647914",
+   "name": "Sumon Das",
+   "phone": "01741338648",
+   "district": "Pabna",
+   "address": "Village Road 11, Upazila Sadar",
+   "type": "Dealer",
+   "items": [
+    {
+     "id": "fattening-feed",
+     "name": "Cattle Fattening Feed",
+     "pack": "50 kg",
+     "qty": 4,
+     "price": 2800
+    }
+   ],
+   "sub": 11200,
+   "fee": 600,
+   "total": 11800,
+   "pay": "Bank Transfer",
+   "status": "Confirmed",
+   "date": "2026-11-15",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647877",
+   "name": "Mizanur Rahman",
+   "phone": "01745255979",
+   "district": "Rangpur",
+   "address": "Village Road 12, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "broiler-grower",
+     "name": "Broiler Grower",
+     "pack": "50 kg",
+     "qty": 11,
+     "price": 3600
+    },
+    {
+     "id": "fish-grower",
+     "name": "Floating Fish Grower",
+     "pack": "25 kg",
+     "qty": 18,
+     "price": 1830
+    }
+   ],
+   "sub": 72540,
+   "fee": 0,
+   "total": 72540,
+   "pay": "Cash on Delivery",
+   "status": "Delivered",
+   "date": "2026-11-14",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647840",
+   "name": "Taslima Khatun",
+   "phone": "01749173310",
+   "district": "Kushtia",
+   "address": "Village Road 13, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "layer-production",
+     "name": "Layer Production",
+     "pack": "50 kg",
+     "qty": 18,
+     "price": 3400
+    }
+   ],
+   "sub": 61200,
+   "fee": 0,
+   "total": 61200,
+   "pay": "bKash / Nagad",
+   "status": "Pending",
+   "date": "2026-11-12",
+   "note": "Please deliver before 10 am.",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647803",
+   "name": "Hasan Ali",
+   "phone": "01753090641",
+   "district": "Sylhet",
+   "address": "Village Road 14, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "fish-starter",
+     "name": "Floating Fish Starter",
+     "pack": "25 kg",
+     "qty": 7,
+     "price": 1780
+    },
+    {
+     "id": "sonali-feed",
+     "name": "Sonali Grower",
+     "pack": "50 kg",
+     "qty": 14,
+     "price": 3450
+    }
+   ],
+   "sub": 60760,
+   "fee": 0,
+   "total": 60760,
+   "pay": "Bank Transfer",
+   "status": "Confirmed",
+   "date": "2026-11-11",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-11"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647766",
+   "name": "Rahim Uddin",
+   "phone": "01757007972",
+   "district": "Bogura",
+   "address": "Village Road 15, Upazila Sadar",
+   "type": "Dealer",
+   "items": [
+    {
+     "id": "dairy-feed",
+     "name": "Dairy Cattle Feed",
+     "pack": "50 kg",
+     "qty": 14,
+     "price": 2750
+    }
+   ],
+   "sub": 38500,
+   "fee": 0,
+   "total": 38500,
+   "pay": "Cash on Delivery",
+   "status": "Dispatched",
+   "date": "2026-11-10",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647729",
+   "name": "Karim Ahmed",
+   "phone": "01760925303",
+   "district": "Gazipur",
+   "address": "Village Road 16, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "broiler-starter",
+     "name": "Broiler Starter",
+     "pack": "50 kg",
+     "qty": 3,
+     "price": 3500
+    },
+    {
+     "id": "broiler-finisher",
+     "name": "Broiler Finisher",
+     "pack": "50 kg",
+     "qty": 10,
+     "price": 3400
+    }
+   ],
+   "sub": 44500,
+   "fee": 0,
+   "total": 44500,
+   "pay": "bKash / Nagad",
+   "status": "Delivered",
+   "date": "2026-11-09",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647692",
+   "name": "Shahana Begum",
+   "phone": "01764842634",
+   "district": "Mymensingh",
+   "address": "Village Road 17, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "layer-grower",
+     "name": "Layer Grower",
+     "pack": "50 kg",
+     "qty": 10,
+     "price": 3350
+    }
+   ],
+   "sub": 33500,
+   "fee": 0,
+   "total": 33500,
+   "pay": "Bank Transfer",
+   "status": "Delivered",
+   "date": "2026-11-07",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-07"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647655",
+   "name": "Abdul Malek",
+   "phone": "01768759965",
+   "district": "Rajshahi",
+   "address": "Village Road 18, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "fish-nursery",
+     "name": "Fish Nursery",
+     "pack": "25 kg",
+     "qty": 17,
+     "price": 1780
+    },
+    {
+     "id": "calf-starter",
+     "name": "Calf Starter",
+     "pack": "25 kg",
+     "qty": 6,
+     "price": 1280
+    }
+   ],
+   "sub": 37940,
+   "fee": 0,
+   "total": 37940,
+   "pay": "Cash on Delivery",
+   "status": "Pending",
+   "date": "2026-11-06",
+   "note": "Please deliver before 10 am.",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-06"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647618",
+   "name": "Nasir Hossain",
+   "phone": "01772677296",
+   "district": "Jessore",
+   "address": "Village Road 19, Upazila Sadar",
+   "type": "Dealer",
+   "items": [
+    {
+     "id": "pangas-feed",
+     "name": "Pangas Sinking Feed",
+     "pack": "25 kg",
+     "qty": 6,
+     "price": 1830
+    }
+   ],
+   "sub": 10980,
+   "fee": 600,
+   "total": 11580,
+   "pay": "bKash / Nagad",
+   "status": "Delivered",
+   "date": "2026-11-05",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647581",
+   "name": "Farzana Akter",
+   "phone": "01776594627",
+   "district": "Tangail",
+   "address": "Village Road 20, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "calf-starter",
+     "name": "Calf Starter",
+     "pack": "25 kg",
+     "qty": 13,
+     "price": 1280
+    },
+    {
+     "id": "pangas-feed",
+     "name": "Pangas Sinking Feed",
+     "pack": "25 kg",
+     "qty": 2,
+     "price": 1830
+    }
+   ],
+   "sub": 20300,
+   "fee": 0,
+   "total": 20300,
+   "pay": "Bank Transfer",
+   "status": "Cancelled",
+   "date": "2026-11-03",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647544",
+   "name": "Jamal Sheikh",
+   "phone": "01780511958",
+   "district": "Dinajpur",
+   "address": "Village Road 21, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "broiler-finisher",
+     "name": "Broiler Finisher",
+     "pack": "50 kg",
+     "qty": 2,
+     "price": 3400
+    }
+   ],
+   "sub": 6800,
+   "fee": 600,
+   "total": 7400,
+   "pay": "Cash on Delivery",
+   "status": "Confirmed",
+   "date": "2026-11-02",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647507",
+   "name": "Rubel Mia",
+   "phone": "01784429289",
+   "district": "Cumilla",
+   "address": "Village Road 22, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "sonali-feed",
+     "name": "Sonali Grower",
+     "pack": "50 kg",
+     "qty": 9,
+     "price": 3450
+    },
+    {
+     "id": "fish-nursery",
+     "name": "Fish Nursery",
+     "pack": "25 kg",
+     "qty": 16,
+     "price": 1780
+    }
+   ],
+   "sub": 59530,
+   "fee": 0,
+   "total": 59530,
+   "pay": "bKash / Nagad",
+   "status": "Delivered",
+   "date": "2026-11-01",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647470",
+   "name": "Sumon Das",
+   "phone": "01788346620",
+   "district": "Pabna",
+   "address": "Village Road 23, Upazila Sadar",
+   "type": "Dealer",
+   "items": [
+    {
+     "id": "fish-grower",
+     "name": "Floating Fish Grower",
+     "pack": "25 kg",
+     "qty": 16,
+     "price": 1830
+    }
+   ],
+   "sub": 29280,
+   "fee": 0,
+   "total": 29280,
+   "pay": "Bank Transfer",
+   "status": "Pending",
+   "date": "2026-10-30",
+   "note": "Please deliver before 10 am.",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647433",
+   "name": "Mizanur Rahman",
+   "phone": "01792263951",
+   "district": "Rangpur",
+   "address": "Village Road 24, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "fattening-feed",
+     "name": "Cattle Fattening Feed",
+     "pack": "50 kg",
+     "qty": 5,
+     "price": 2800
+    },
+    {
+     "id": "layer-grower",
+     "name": "Layer Grower",
+     "pack": "50 kg",
+     "qty": 12,
+     "price": 3350
+    }
+   ],
+   "sub": 54200,
+   "fee": 0,
+   "total": 54200,
+   "pay": "Cash on Delivery",
+   "status": "Confirmed",
+   "date": "2026-10-29",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647396",
+   "name": "Taslima Khatun",
+   "phone": "01796181282",
+   "district": "Kushtia",
+   "address": "Village Road 25, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "broiler-grower",
+     "name": "Broiler Grower",
+     "pack": "50 kg",
+     "qty": 12,
+     "price": 3600
+    }
+   ],
+   "sub": 43200,
+   "fee": 0,
+   "total": 43200,
+   "pay": "bKash / Nagad",
+   "status": "Dispatched",
+   "date": "2026-10-28",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647359",
+   "name": "Hasan Ali",
+   "phone": "01710009861",
+   "district": "Sylhet",
+   "address": "Village Road 26, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "layer-production",
+     "name": "Layer Production",
+     "pack": "50 kg",
+     "qty": 19,
+     "price": 3400
+    },
+    {
+     "id": "broiler-starter",
+     "name": "Broiler Starter",
+     "pack": "50 kg",
+     "qty": 8,
+     "price": 3500
+    }
+   ],
+   "sub": 92600,
+   "fee": 0,
+   "total": 92600,
+   "pay": "Bank Transfer",
+   "status": "Delivered",
+   "date": "2026-10-27",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647322",
+   "name": "Rahim Uddin",
+   "phone": "01710401594",
+   "district": "Bogura",
+   "address": "Village Road 27, Upazila Sadar",
+   "type": "Dealer",
+   "items": [
+    {
+     "id": "fish-starter",
+     "name": "Floating Fish Starter",
+     "pack": "25 kg",
+     "qty": 8,
+     "price": 1780
+    }
+   ],
+   "sub": 14240,
+   "fee": 600,
+   "total": 14840,
+   "pay": "Cash on Delivery",
+   "status": "Delivered",
+   "date": "2026-10-25",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-10-25"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647285",
+   "name": "Karim Ahmed",
+   "phone": "01710793327",
+   "district": "Gazipur",
+   "address": "Village Road 28, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "dairy-feed",
+     "name": "Dairy Cattle Feed",
+     "pack": "50 kg",
+     "qty": 15,
+     "price": 2750
+    },
+    {
+     "id": "dairy-feed",
+     "name": "Dairy Cattle Feed",
+     "pack": "50 kg",
+     "qty": 4,
+     "price": 2750
+    }
+   ],
+   "sub": 52250,
+   "fee": 0,
+   "total": 52250,
+   "pay": "bKash / Nagad",
+   "status": "Pending",
+   "date": "2026-10-24",
+   "note": "Please deliver before 10 am.",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-10-24"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647248",
+   "name": "Shahana Begum",
+   "phone": "01711185060",
+   "district": "Mymensingh",
+   "address": "Village Road 29, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "broiler-starter",
+     "name": "Broiler Starter",
+     "pack": "50 kg",
+     "qty": 4,
+     "price": 3500
+    }
+   ],
+   "sub": 14000,
+   "fee": 600,
+   "total": 14600,
+   "pay": "Bank Transfer",
+   "status": "Delivered",
+   "date": "2026-10-23",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-10-23"
+    }
+   ]
+  },
+  {
+   "no": "FF-2647211",
+   "name": "Abdul Malek",
+   "phone": "01711576793",
+   "district": "Rajshahi",
+   "address": "Village Road 30, Upazila Sadar",
+   "type": "Farmer",
+   "items": [
+    {
+     "id": "layer-grower",
+     "name": "Layer Grower",
+     "pack": "50 kg",
+     "qty": 11,
+     "price": 3350
+    },
+    {
+     "id": "fish-starter",
+     "name": "Floating Fish Starter",
+     "pack": "25 kg",
+     "qty": 18,
+     "price": 1780
+    }
+   ],
+   "sub": 68890,
+   "fee": 0,
+   "total": 68890,
+   "pay": "Cash on Delivery",
+   "status": "Cancelled",
+   "date": "2026-10-21",
+   "note": "",
+   "log": [
+    {
+     "s": "Order placed",
+     "t": "2026-10-21"
+    }
+   ]
+  }
+ ],
+ "enquiries": [
+  {
+   "id": "E100",
+   "type": "Dealership",
+   "name": "Anwar Hossain",
+   "phone": "01711-238900",
+   "email": "anwar.feeds@gmail.com",
+   "subject": "Dealership in Sherpur",
+   "message": "I run an agro shop in Sherpur town and would like to become an FFIL dealer. Please share the requirements.",
+   "status": "New",
+   "date": "2026-11-25"
+  },
+  {
+   "id": "E101",
+   "type": "Product Information",
+   "name": "Shirin Akter",
+   "phone": "01819-442211",
+   "email": "",
+   "subject": "Layer feed for 2,000 birds",
+   "message": "Which layer feed should I use at week 22, and what is the price for 50 kg?",
+   "status": "New",
+   "date": "2026-11-23"
+  },
+  {
+   "id": "E102",
+   "type": "Distribution Partnership",
+   "name": "Delta Agro Ltd.",
+   "phone": "01913-778812",
+   "email": "info@deltaagro.bd",
+   "subject": "Distribution in Khulna division",
+   "message": "We are interested in distribution partnership for fish feed in Khulna and Bagerhat.",
+   "status": "New",
+   "date": "2026-11-21"
+  },
+  {
+   "id": "E103",
+   "type": "General Inquiry",
+   "name": "Mahbub Alam",
+   "phone": "01552-901234",
+   "email": "",
+   "subject": "Factory visit",
+   "message": "Can our farmer group visit your factory next month?",
+   "status": "Replied",
+   "date": "2026-11-19"
+  },
+  {
+   "id": "E104",
+   "type": "Product Information",
+   "name": "Biplob Sarkar",
+   "phone": "01790-112233",
+   "email": "biplob@gmail.com",
+   "subject": "Pangas feed size",
+   "message": "What pellet size do you recommend for 200 g pangas?",
+   "status": "Replied",
+   "date": "2026-11-17"
+  },
+  {
+   "id": "E105",
+   "type": "Other",
+   "name": "Nusrat Jahan",
+   "phone": "01677-554433",
+   "email": "",
+   "subject": "Invoice copy",
+   "message": "Please send a copy of my last invoice.",
+   "status": "Closed",
+   "date": "2026-11-15"
+  }
+ ],
+ "dealers": [
+  {
+   "id": "D200",
+   "biz": "Bismillah Agro Center",
+   "name": "Md. Shafiq",
+   "district": "Sherpur",
+   "phone": "01711-238900",
+   "volume": "15 tonnes / month",
+   "status": "Pending",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "D201",
+   "biz": "Green Valley Traders",
+   "name": "Ratan Kumar",
+   "district": "Natore",
+   "phone": "01819-001122",
+   "volume": "25 tonnes / month",
+   "status": "Pending",
+   "date": "2026-11-21"
+  },
+  {
+   "id": "D202",
+   "biz": "Padma Feed House",
+   "name": "Alamgir Hossain",
+   "district": "Rajshahi",
+   "phone": "01712-556677",
+   "volume": "40 tonnes / month",
+   "status": "Approved",
+   "date": "2026-11-18"
+  },
+  {
+   "id": "D203",
+   "biz": "Sonali Poultry Supplies",
+   "name": "Rezaul Karim",
+   "district": "Bogura",
+   "phone": "01913-334455",
+   "volume": "60 tonnes / month",
+   "status": "Approved",
+   "date": "2026-11-15"
+  },
+  {
+   "id": "D204",
+   "biz": "Meghna Agro",
+   "name": "Shahidul Islam",
+   "district": "Cumilla",
+   "phone": "01815-998877",
+   "volume": "30 tonnes / month",
+   "status": "Approved",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "D205",
+   "biz": "New Star Traders",
+   "name": "Masud Rana",
+   "district": "Pabna",
+   "phone": "01700-112244",
+   "volume": "8 tonnes / month",
+   "status": "Rejected",
+   "date": "2026-11-09"
+  }
+ ]
+}

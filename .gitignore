@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+deploy/target.txt
+
+# Live data: database, uploads, backups
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Tests and logs
+test-results/
+playwright-report/
+coverage/
+*.log
+
+# Editors and systems
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+
+# Client files kept off the public repository
+/brand/
+/design/
+/screenshots/

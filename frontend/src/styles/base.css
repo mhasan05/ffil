@@ -1,0 +1,80 @@
+/* Layout knobs apply to one element only, so a wide grid does not stretch the stacks inside it. */
+@property --gap { syntax: '*'; inherits: false; }
+@property --min { syntax: '*'; inherits: false; }
+
+:root {
+  --green: #008B48;
+  --green-dark: #007A3F;
+  --green-bright: #00A155;
+  --green-tint: #E8F4EC;
+  --navy: #27277F;
+  --navy-deep: #1E1E66;
+  --navy-dark: #16164D;
+  --navy-tint: #D9DAF0;
+  --red: #C91D2B;
+  --ink: #202B26;
+  --ink-2: #3E4B44;
+  --muted: #65736B;
+  --faint: #8A978F;
+  --border: #DCE6DE;
+  --line: #EEF2EE;
+  --surface: #F7F9F7;
+  --white: #FFFFFF;
+  --head: Manrope, system-ui, sans-serif;
+  --body: Inter, system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--white); color: var(--ink); font-family: var(--body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4, p, blockquote { margin: 0; }
+h1, h2, h3, h4 { font-family: var(--head); font-weight: 800; overflow-wrap: break-word; }
+img, video { max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+a { color: var(--green); }
+a:hover { color: var(--navy); }
+:focus-visible { outline: 3px solid rgba(0, 139, 72, .45); outline-offset: 2px; }
+input::placeholder, textarea::placeholder { color: var(--faint); opacity: 1; }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 26px; border: 1.5px solid transparent; border-radius: 10px; font-family: var(--head); font-weight: 700; font-size: 15px; line-height: 1.2; text-align: center; text-decoration: none; transition: background .2s, color .2s, border-color .2s; }
+.btn:disabled { opacity: .7; }
+.btn-green { background: var(--green); color: var(--white); }
+.btn-green:hover { background: var(--green-dark); color: var(--white); }
+.btn-green.on-dark:hover { background: var(--green-bright); }
+.btn-navy { background: var(--navy); color: var(--white); }
+.btn-navy:hover { background: var(--navy-deep); color: var(--white); }
+.btn-outline { background: transparent; border-color: var(--navy); color: var(--navy); }
+.btn-outline:hover { background: var(--navy); color: var(--white); }
+.btn-ghost { background: transparent; border-color: rgba(255, 255, 255, .55); color: var(--white); }
+.btn-ghost:hover { background: var(--white); color: var(--navy); }
+.btn-white { background: var(--white); color: var(--navy); }
+.btn-white:hover { background: var(--navy); color: var(--white); }
+.btn-line { background: var(--white); border-color: var(--border); color: var(--navy); }
+.btn-line:hover { border-color: var(--green); color: var(--green); }
+.btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.link-btn { border: 0; background: none; padding: 0; font-family: var(--head); font-weight: 700; font-size: 14px; color: var(--green); }
+
+/* form fields */
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; font-size: 14px; font-weight: 600; }
+.field input, .field select, .field textarea { width: 100%; min-width: 0; height: 50px; padding: 0 14px; border: 1.5px solid var(--border); border-radius: 10px; background: var(--white); color: var(--ink); font-weight: 400; font-size: 15px; outline: none; }
+.field textarea { height: auto; min-height: 110px; padding: 12px 14px; line-height: 1.55; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--green); box-shadow: 0 0 0 4px rgba(0, 139, 72, .12); }
+.field.bad input, .field.bad select, .field.bad textarea { border-color: var(--red); }
+.field-err { color: var(--red); font-size: 13px; font-weight: 500; }
+.alert { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 1px solid #F1C3C7; border-radius: 12px; background: #FBEDEE; color: #8F1520; font-size: 14px; line-height: 1.5; }
+.alert b { font-weight: 800; }
+
+/* modal */
+.overlay { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(16, 22, 40, .6); }
+.modal { width: 100%; max-height: calc(100dvh - 40px); overflow: auto; border-radius: 20px; background: var(--white); box-shadow: 0 30px 80px rgba(0, 0, 0, .3); }
+
+@media (max-width: 640px) {
+  /* 16px stops iOS zooming the page when a field is focused */
+  input, select, textarea, .field input, .field select, .field textarea { font-size: 16px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}

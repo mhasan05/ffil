@@ -1,0 +1,36 @@
+import { readFileSync } from 'node:fs';
+import type { Db } from '../db.ts';
+import type { Article, Category, Dealer, Enquiry, Media, Order, Page, Product, Settings } from '../types.ts';
+
+const read = <T>(name: string): T => JSON.parse(readFileSync(new URL(`./${name}.json`, import.meta.url), 'utf8'));
+
+export interface Content { products: Product[]; categories: Category[]; news: Article[]; pages: Page[]; menu: string[]; settings: Settings & { notify: { sms?: boolean } }; media: Media[] }
+export const startingContent = () => read<Content>('content');
+
+/** Fill an empty database with the website's starting content. Never touches an existing one. */
+export function seedIfEmpty(db: Db) {
+  if (db.kv.get('settings')) return false;
+  const c = startingContent();
+  delete c.settings.notify.sms;
+  db.tx(() => {
+    db.docs.replaceAll('category', c.categories);
+    db.docs.replaceAll('product', c.products);
+    db.docs.replaceAll('news', c.news);
+    db.docs.replaceAll('page', c.pages.map(p => ({ ...p, rev: 0 })));
+    db.docs.replaceAll('media', c.media);
+    db.kv.set('menu', c.menu);
+    db.kv.set('settings', c.settings);
+  });
+  return true;
+}
+
+/** Sample orders, enquiries and dealers for trying the admin. Not for a live site. */
+export function addDemoData(db: Db) {
+  const d = read<{ orders: Order[]; enquiries: Enquiry[]; dealers: Dealer[] }>('demo');
+  db.tx(() => {
+    d.orders.forEach((o, i) => { if (!db.orders.find(o.no)) db.orders.insert(o, null, Date.parse(o.date) - i); });
+    const add = <T extends { id: string }>(kind: 'enquiry' | 'dealer', list: T[]) => list.forEach(x => { if (!db.docs.find(kind, x.id)) db.docs.insert(kind, x as never, 'last'); });
+    add('enquiry', d.enquiries);
+    add('dealer', d.dealers);
+  });
+}
