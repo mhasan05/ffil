@@ -7,8 +7,8 @@ import { download, upload, uploadImage } from '../../lib/files';
 import { digits, errorText, initials, isEmail } from '../../lib/format';
 import { Badge, Dialog, FileButton, RowsEditor, Table, useAdmin, useParam } from '../kit';
 
-const ROLES = ['Super Admin', 'Sales Manager', 'Content Editor', 'Quality Officer'];
-const PERMS: [string, number[]][] = [['Dashboard', [1, 1, 1, 1]], ['Orders & customers', [1, 1, 0, 0]], ['Dealers', [1, 1, 0, 0]], ['Products & categories', [1, 1, 1, 1]], ['Website content & news', [1, 0, 1, 0]], ['Enquiries', [1, 1, 1, 0]], ['Users & settings', [1, 0, 0, 0]]];
+const ROLES = ['Super Admin', 'Sales Manager', 'Content Editor', 'Quality Officer', 'HR Manager'];
+const PERMS: [string, number[]][] = [['Dashboard', [1, 1, 1, 1, 1]], ['Orders & customers', [1, 1, 0, 0, 0]], ['Dealers', [1, 1, 0, 0, 0]], ['Products & categories', [1, 1, 1, 1, 0]], ['Website content & news', [1, 0, 1, 0, 0]], ['Enquiries', [1, 1, 1, 0, 0]], ['Careers & applications', [1, 0, 0, 0, 1]], ['Users & settings', [1, 0, 0, 0, 0]]];
 
 export function Users() {
   const { users, me } = useDb();
@@ -72,7 +72,7 @@ export function Users() {
 
 const TABS = [['company', 'Company'], ['content', 'Site content'], ['order', 'Ordering & Payments'], ['notify', 'Notifications'], ['data', 'Data & Backup']];
 const COMPANY: [keyof SettingsData['company'], string, boolean?][] = [['name', 'Company name'], ['short', 'Short name'], ['phone', 'Phone'], ['email', 'Email'], ['address', 'Office address', true], ['hours', 'Office hours'], ['facebook', 'Facebook URL'], ['linkedin', 'LinkedIn URL'], ['youtube', 'YouTube URL']];
-const ALERTS: ['newOrder' | 'newEnquiry' | 'dealerApp' | 'lowStock', string][] = [['newOrder', 'New order placed'], ['newEnquiry', 'New enquiry received'], ['dealerApp', 'New dealer application'], ['lowStock', 'Low stock alert']];
+const ALERTS: ['newOrder' | 'newEnquiry' | 'dealerApp' | 'jobApp' | 'lowStock', string][] = [['newOrder', 'New order placed'], ['newEnquiry', 'New enquiry received'], ['dealerApp', 'New dealer application'], ['jobApp', 'New job application'], ['lowStock', 'Low stock alert']];
 const TEXTS: [string, [keyof SiteContent, string, 'area'?][]][] = [
   ['Header', [['brand1', 'Brand line 1'], ['brand2', 'Brand line 2'], ['headerButton', 'Button label'], ['headerButtonLink', 'Button link']]],
   ['Product pages', [['productNote', 'Description note', 'area'], ['usageNote', 'Usage note', 'area'], ['analysisNote', 'Nutrition note'], ['feedingNote', 'Feeding note', 'area'], ['productCtaTitle', 'Bottom banner heading'], ['productCtaText', 'Bottom banner text']]],

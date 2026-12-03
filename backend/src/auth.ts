@@ -6,14 +6,16 @@ import { HttpError } from './errors.ts';
 import { ROLES } from './types.ts';
 import { newToken, sha } from './util.ts';
 
-export type Area = 'orders' | 'dealers' | 'catalogue' | 'content' | 'enquiries' | 'system';
+export type Area = 'orders' | 'dealers' | 'catalogue' | 'content' | 'enquiries' | 'careers' | 'system';
 type Role = (typeof ROLES)[number];
 /** The single source of truth for who may do what. */
 export const AREAS: Record<Role, Area[]> = {
-  'Super Admin': ['orders', 'dealers', 'catalogue', 'content', 'enquiries', 'system'],
+  'Super Admin': ['orders', 'dealers', 'catalogue', 'content', 'enquiries', 'careers', 'system'],
   'Sales Manager': ['orders', 'dealers', 'catalogue', 'enquiries'],
   'Content Editor': ['catalogue', 'content', 'enquiries'],
   'Quality Officer': ['catalogue'],
+  // Sees applicants' personal details and CVs, so only this role and Super Admin.
+  'HR Manager': ['careers'],
 };
 
 export interface User { id: string; name: string; email: string; role: Role; password: string | null; status: string; last_seen: number | null }

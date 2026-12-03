@@ -55,7 +55,7 @@ export type SectionType =
   | 'slider' | 'hero' | 'pageHeader' | 'categoryStrip' | 'intro' | 'textImage' | 'stats' | 'cards' | 'steps'
   | 'banner' | 'panels' | 'timeline' | 'stages' | 'specs' | 'products' | 'catalogue' | 'categoryLinks' | 'feedGuide'
   | 'resources' | 'gallery' | 'faq' | 'support' | 'news' | 'newsIndex' | 'contactCards' | 'contact' | 'map'
-  | 'cta' | 'richText';
+  | 'cta' | 'richText' | 'jobs';
 export type Row = Record<string, string>;
 export interface Section { id: string; type: SectionType; enabled: boolean; fields: Record<string, string | Row[]> }
 export interface Page {
@@ -85,15 +85,25 @@ export interface Settings {
   content: SiteContent;
   company: { name: string; short: string; phone: string; email: string; address: string; hours: string; facebook: string; linkedin: string; youtube: string; logo: string };
   order: { enabled: boolean; fee: number; free: number; cod: boolean; bkash: boolean; bank: boolean; prefix: string };
-  notify: { newOrder: boolean; newEnquiry: boolean; dealerApp: boolean; lowStock: boolean; lowStockAt: number; email: string };
+  notify: { newOrder: boolean; newEnquiry: boolean; dealerApp: boolean; lowStock: boolean; jobApp: boolean; lowStockAt: number; email: string };
 }
 
-export type Area = 'orders' | 'dealers' | 'catalogue' | 'content' | 'enquiries' | 'system';
+export type Area = 'orders' | 'dealers' | 'catalogue' | 'content' | 'enquiries' | 'careers' | 'system';
+
+export interface Job {
+  id: string; posted: string; title: string; department: string; location: string; type: 'Full-time' | 'Part-time' | 'Contract' | 'Internship';
+  vacancies: number; experience: string; salary: string; deadline: string; summary: string; description: string; status: 'Published' | 'Draft' | 'Closed';
+}
+export interface Application {
+  id: string; jobId: string; jobTitle: string; name: string; phone: string; email: string; location: string; experience: string; salary: string;
+  coverLetter: string; cvFile: string; cvName: string; cvSize: string; status: 'New' | 'Shortlisted' | 'Interview' | 'Hired' | 'Rejected'; notes: string; date: string;
+}
 export interface Me { id: string; name: string; email: string; role: string; areas: Area[] }
 
 export interface Db {
   siteUrl: string; me: Me | null; mailEnabled: boolean;
   products: Product[]; categories: Category[]; orders: Order[]; enquiries: Enquiry[];
   dealers: Dealer[]; news: Article[]; users: User[]; media: Media[]; pages: Page[]; menu: string[];
+  jobs: Job[]; applications: Application[];
   settings: Settings;
 }

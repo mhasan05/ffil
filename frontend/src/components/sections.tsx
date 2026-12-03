@@ -7,6 +7,7 @@ import { useDb } from '../api/store';
 import type { Section } from '../api/types';
 import { Catalogue } from '../pages/catalogue';
 import { NewsIndex } from '../pages/news';
+import { JobList } from '../pages/careers';
 import { sized, telHref } from '../lib/format';
 import { EnquiryForm } from './EnquiryForm';
 import { HeroSlider } from './HeroSlider';
@@ -316,6 +317,7 @@ export function SectionView({ s, pageTitle, first }: { s: Section; pageTitle: st
       const items = publishedNews(db).slice(0, Math.max(1, parseInt(f('limit')) || 3));
       return <section className={'sec' + cls}><div className="wrap stack" style={gap('40px')}><Head s={s} light={dark} /><div className="cols" style={gap('24px', '300px')}>{items.map(n => <NewsCard key={n.id} n={n} />)}</div></div></section>;
     }
+    case 'jobs': return <JobList eyebrow={f('eyebrow')} title={f('title')} text={f('text')} empty={f('empty')} />;
     case 'newsIndex': return <NewsIndex title={f('title')} desc={f('desc')} perPage={Math.max(1, parseInt(f('perPage')) || 6)} />;
     case 'contactCards':
       return (

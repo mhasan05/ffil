@@ -7,7 +7,7 @@ import { ORDER_STATUSES, ROLES, articleFields, articleSchema, categoryFields, ca
 import { digits, slugify, today, uid, uniqueId } from '../util.ts';
 
 type P = { Params: { id: string } };
-const RESERVED = ['/admin', '/api', '/uploads', '/assets', '/404', '/order', '/products', '/news'];
+const RESERVED = ['/admin', '/api', '/uploads', '/assets', '/404', '/order', '/products', '/news', '/careers'];
 
 export function adminRoutes({ app, db, auth, config, mailer }: App) {
   const { docs } = db;
@@ -33,6 +33,8 @@ export function adminRoutes({ app, db, auth, config, mailer }: App) {
       dealers: areas.includes('dealers') ? docs.list('dealer') : [],
       enquiries: areas.includes('enquiries') ? docs.list('enquiry') : [],
       users: areas.includes('system') ? users() : [],
+      jobs: areas.includes('careers') ? docs.list('job') : [],
+      applications: areas.includes('careers') ? docs.list('application') : [],
     };
   });
 

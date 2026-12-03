@@ -13,6 +13,8 @@ import type { Db } from './db.ts';
 import { HttpError } from './errors.ts';
 import { createMailer, type Mailer } from './mail.ts';
 import { adminRoutes } from './routes/admin.ts';
+import { careerRoutes } from './routes/careers.ts';
+import { upgradeContent } from './seed/index.ts';
 import { authRoutes } from './routes/auth.ts';
 import { mediaRoutes } from './routes/media.ts';
 import { publicRoutes } from './routes/public.ts';
@@ -68,7 +70,9 @@ export async function buildApp(config: Config, db: Db, opts: { logger?: boolean;
 
   const ctx: App = { app, db, config, auth, mailer };
   app.get('/api/health', async () => ({ ok: true }));
+  upgradeContent(db);
   publicRoutes(ctx);
+  careerRoutes(ctx);
   authRoutes(ctx);
   adminRoutes(ctx);
   mediaRoutes(ctx);

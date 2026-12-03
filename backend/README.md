@@ -54,4 +54,5 @@ Vite forwards `/api` and `/uploads` to port 4000.
 4. Fill in the `SMTP_*` values, or no alerts, replies, invitations or password emails are sent.
 5. Run one copy of the server only, kept alive by systemd or pm2.
 6. Schedule `npm run backup` daily and copy the result to another machine.
-   To restore: stop the server, put `ffil.db` and `uploads/` back into `DATA_DIR`, start it.
+   To restore: stop the server, put `ffil.db`, `uploads/` and `cv/` back into `DATA_DIR`, start it.
+   `cv/` holds job applicants' CVs: keep backups private, and delete old applications in the admin when no longer needed.

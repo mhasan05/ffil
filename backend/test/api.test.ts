@@ -330,5 +330,5 @@ test('content restore replaces content, keeps orders, and refuses broken files',
   assert.equal(db.docs.need('product', 'broiler-starter').name, 'Restored');
   assert.equal(db.orders.list().length, 1);
   assert.equal((await call('POST', '/api/admin/import', { ...b, pages: [] })).statusCode, 400);
-  assert.equal(db.docs.list('page').length, 12);
+  assert.equal(db.docs.list('page').length, 13);
 });

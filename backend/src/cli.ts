@@ -32,8 +32,10 @@ if (command === 'create-admin') {
   if (existsSync(join(dir, 'ffil.db'))) { console.error(`${dir} already holds a backup.`); process.exit(1); }
   mkdirSync(dir, { recursive: true });
   db.run('VACUUM INTO ?', join(dir, 'ffil.db')); // safe while the server is running
-  const uploads = join(config.dataDir, 'uploads');
-  if (existsSync(uploads)) cpSync(uploads, join(dir, 'uploads'), { recursive: true });
+  for (const folder of ['uploads', 'cv']) { // public uploads, private CVs
+    const from = join(config.dataDir, folder);
+    if (existsSync(from)) cpSync(from, join(dir, folder), { recursive: true });
+  }
   console.log('Backup written to ' + dir);
 } else if (command === 'has-users') {
   process.exitCode = db.get('SELECT 1 FROM users') ? 0 : 3; // used by the deploy script

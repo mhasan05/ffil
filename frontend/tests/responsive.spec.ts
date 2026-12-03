@@ -2,9 +2,9 @@ import { expect, signIn, test } from './helpers';
 
 const PATHS = [
   '/', '/about', '/products', '/products/category/poultry', '/products/broiler-starter', '/quality-assurance', '/facilities', '/farmer-support',
-  '/news', '/news/dealer-meet-2026', '/contact', '/order', '/privacy-policy', '/terms', '/does-not-exist',
+  '/news', '/news/dealer-meet-2026', '/careers', '/careers/sales-officer', '/contact', '/order', '/privacy-policy', '/terms', '/does-not-exist',
   ...['', '/orders', '/orders/FF-2648210', '/customers', '/dealers', '/products', '/products/broiler-starter', '/categories', '/pages', '/pages/home', '/pages/quality',
-    '/news', '/news/lab-upgrade', '/media', '/enquiries', '/users', '/settings', '/settings?tab=content', '/settings?tab=order', '/settings?tab=notify', '/settings?tab=data'].map(x => '/admin' + x),
+    '/news', '/news/lab-upgrade', '/media', '/enquiries', '/careers', '/careers/applications', '/careers/new', '/users', '/settings', '/settings?tab=content', '/settings?tab=order', '/settings?tab=notify', '/settings?tab=data'].map(x => '/admin' + x),
 ];
 
 for (const width of [320, 375, 768, 1024, 1280, 1440]) {
@@ -12,6 +12,7 @@ for (const width of [320, 375, 768, 1024, 1280, 1440]) {
     test.setTimeout(240_000);
     await page.setViewportSize({ width, height: 800 });
     await signIn(page);
+    await page.request.post('/api/admin/jobs', { data: { title: 'Sales Officer', department: 'Sales', location: 'Bogura', type: 'Full-time', vacancies: 2, experience: '2+ years', salary: 'Negotiable', deadline: '', summary: 'Grow our dealer network.', description: ['## Duties', '- Visit dealers'].join('\n\n'), status: 'Published' } });
     const errors: string[] = [];
     page.on('pageerror', e => errors.push(e.message));
     for (const path of PATHS) {

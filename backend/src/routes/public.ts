@@ -4,6 +4,7 @@ import { HttpError } from '../errors.ts';
 import { newEnquiry, newOrder, type Enquiry, type Order } from '../types.ts';
 import { sixDigits, today, uid } from '../util.ts';
 import type { Db } from '../db.ts';
+import { openJobs } from './careers.ts';
 
 /** Everything the public website shows, and nothing else: no drafts, stock levels, staff, customers or alert addresses. */
 export function siteData(db: Db, siteUrl: string) {
@@ -15,6 +16,7 @@ export function siteData(db: Db, siteUrl: string) {
     categories,
     products: db.docs.list('product').filter(p => p.status === 'Published' && active.has(p.cat)).map(p => ({ ...p, stock: 0 })),
     news: db.docs.list('news').filter(n => n.status === 'Published'),
+    jobs: openJobs(db),
     pages: db.docs.list('page').filter(p => p.status === 'Published').map(p => ({ ...p, sections: p.sections.filter(s => s.enabled) })),
     menu: db.kv.get<string[]>('menu') ?? [],
     settings,

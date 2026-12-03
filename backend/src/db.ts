@@ -2,7 +2,7 @@ import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { DatabaseSync, type SQLInputValue } from 'node:sqlite';
 import { HttpError } from './errors.ts';
-import type { Article, Category, Dealer, Enquiry, Media, Order, OrderItem, Page, Product, Settings } from './types.ts';
+import type { Application, Article, Category, Dealer, Enquiry, Job, Media, Order, OrderItem, Page, Product, Settings } from './types.ts';
 
 /** Append new steps; never edit one that has shipped. Each runs once. */
 const MIGRATIONS = [
@@ -30,7 +30,7 @@ const MIGRATIONS = [
    CREATE INDEX order_log_no ON order_log (order_no);`,
 ];
 
-interface Kinds { product: Product; category: Category; news: Article; page: Page; dealer: Dealer; enquiry: Enquiry; media: Media }
+interface Kinds { product: Product; category: Category; news: Article; page: Page; dealer: Dealer; enquiry: Enquiry; media: Media; job: Job; application: Application }
 type Kind = keyof Kinds;
 type Row = Record<string, SQLInputValue>;
 

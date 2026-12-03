@@ -14,6 +14,7 @@ import { ArticleEditor, Enquiries, MediaLibrary, NewsList } from './screens/cont
 import { PageBuilder, Pages } from './screens/pages';
 import { Customers, Dashboard, Dealers, OrderDetail, Orders } from './screens/sales';
 import { Settings, Users } from './screens/system';
+import { Applications, JobEditor, Jobs } from './screens/careers';
 
 export default function Admin() {
   const signed = !!useDb().me;
@@ -37,6 +38,9 @@ export default function Admin() {
           <Route path="news/:id" element={<Need area="content"><ArticleEditor /></Need>} />
           <Route path="media" element={<Need area="content"><MediaLibrary /></Need>} />
           <Route path="enquiries" element={<Need area="enquiries"><Enquiries /></Need>} />
+          <Route path="careers" element={<Need area="careers"><Jobs /></Need>} />
+          <Route path="careers/applications" element={<Need area="careers"><Applications /></Need>} />
+          <Route path="careers/:id" element={<Need area="careers"><JobEditor /></Need>} />
           <Route path="users" element={<Need area="system"><Users /></Need>} />
           <Route path="settings" element={<Need area="system"><Settings /></Need>} />
           <Route path="*" element={<Navigate to="/admin" replace />} />
@@ -51,7 +55,7 @@ function Need({ area, children }: { area: Area; children: ReactNode }) {
   return useDb().me?.areas.includes(area) ? children : <p className="none card-a">Your role does not include this area.</p>;
 }
 
-const TITLES: Record<string, string> = { orders: 'Orders', customers: 'Customers', dealers: 'Dealers', products: 'Products', categories: 'Categories', pages: 'Pages', news: 'News & Updates', media: 'Media Library', enquiries: 'Enquiries', users: 'Users & Roles', settings: 'Settings' };
+const TITLES: Record<string, string> = { orders: 'Orders', customers: 'Customers', dealers: 'Dealers', products: 'Products', categories: 'Categories', pages: 'Pages', news: 'News & Updates', media: 'Media Library', enquiries: 'Enquiries', users: 'Users & Roles', settings: 'Settings', careers: 'Careers' };
 
 function Shell() {
   const db = useDb();
@@ -98,12 +102,14 @@ function Shell() {
     ['CATALOGUE', [['products', 'Products', 'catalogue', low.length], ['categories', 'Categories', 'catalogue']]],
     ['WEBSITE', [['pages', 'Pages', 'content'], ['news', 'News & Updates', 'content'], ['media', 'Media Library', 'content']]],
     ['INBOX', [['enquiries', 'Enquiries', 'enquiries', fresh.length]]],
+    ['PEOPLE', [['careers', 'Careers', 'careers', db.applications.filter(a => a.status === 'New').length]]],
     ['SYSTEM', [['users', 'Users & Roles', 'system'], ['settings', 'Settings', 'system']]],
   ];
   const groups = all.map(([label, items]) => [label, items.filter(x => !x[2] || may(x[2]))] as const).filter(g => g[1].length);
   const notifs = [
     ...pending.slice(0, 3).map(o => ({ text: `New order ${o.no} from ${o.name}`, time: o.date, color: 'var(--green)', to: '/admin/orders/' + o.no })),
     ...fresh.slice(0, 2).map(e => ({ text: 'Enquiry: ' + e.subject, time: e.date, color: 'var(--navy)', to: '/admin/enquiries?id=' + e.id })),
+    ...db.applications.filter(a => a.status === 'New').slice(0, 2).map(a => ({ text: `Application: ${a.name} for ${a.jobTitle}`, time: a.date, color: 'var(--green)', to: '/admin/careers/applications?id=' + a.id })),
     ...low.slice(0, 2).map(p => ({ text: `Low stock: ${p.name} (${p.stock} bags)`, time: 'Inventory', color: 'var(--red)', to: '/admin/products?tab=low' })),
   ];
 
@@ -114,6 +120,7 @@ function Shell() {
     : area === 'orders' ? 'Order Details'
     : area === 'products' ? (sub === 'new' ? 'Add Product' : 'Edit Product')
     : area === 'news' ? (sub === 'new' ? 'New Article' : 'Edit Article')
+    : area === 'careers' ? (sub === 'applications' ? 'Applications' : sub === 'new' ? 'New Position' : 'Edit Position')
     : db.pages.find(p => p.id === sub)?.title ?? 'Edit Page';
   useSeo(title + ' | FFIL Admin', '', { noindex: true });
 

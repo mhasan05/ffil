@@ -11,9 +11,9 @@ const listeners = new Set<() => void>();
 export const getDb = () => db;
 const set = (next: Db) => { db = next; listeners.forEach(l => l()); };
 
-const EMPTY = { orders: [], enquiries: [], dealers: [], users: [], media: [], me: null, mailEnabled: false };
-const NO_ALERTS = { newOrder: false, newEnquiry: false, dealerApp: false, lowStock: false, lowStockAt: 0, email: '' };
-type Site = Pick<Db, 'siteUrl' | 'categories' | 'products' | 'news' | 'pages' | 'menu'> & { settings: Omit<Db['settings'], 'notify'> };
+const EMPTY = { orders: [], enquiries: [], dealers: [], users: [], media: [], applications: [], me: null, mailEnabled: false };
+const NO_ALERTS = { newOrder: false, newEnquiry: false, dealerApp: false, lowStock: false, jobApp: false, lowStockAt: 0, email: '' };
+type Site = Pick<Db, 'siteUrl' | 'categories' | 'products' | 'news' | 'pages' | 'menu' | 'jobs'> & { settings: Omit<Db['settings'], 'notify'> };
 const fromSite = (s: Site): Db => ({ ...EMPTY, ...s, settings: { ...s.settings, notify: NO_ALERTS } });
 
 /** Remembers that staff use this browser, so visitors never trigger a staff request. Holds no secret. */

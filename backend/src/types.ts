@@ -8,7 +8,7 @@ const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 const kv = z.object({ k: line(), v: line() });
 const taka = z.number().int().min(0).max(10_000_000);
 
-export const ROLES = ['Super Admin', 'Sales Manager', 'Content Editor', 'Quality Officer'] as const;
+export const ROLES = ['Super Admin', 'Sales Manager', 'Content Editor', 'Quality Officer', 'HR Manager'] as const;
 export const ORDER_STATUSES = ['Pending', 'Confirmed', 'Dispatched', 'Delivered', 'Cancelled'] as const;
 
 export const productFields = z.object({
@@ -54,7 +54,7 @@ export const settingsSchema = z.object({
   }),
   company: z.object({ name: line(), short: line(), phone: line(), email: line(), address: line(400), hours: line(), facebook: line(500), linkedin: line(500), youtube: line(500), logo: text(1000) }),
   order: z.object({ enabled: z.boolean(), fee: taka, free: taka, cod: z.boolean(), bkash: z.boolean(), bank: z.boolean(), prefix: z.string().max(10).regex(/^[A-Za-z0-9-]*$/, 'Use letters, numbers and dashes in the order prefix') }),
-  notify: z.object({ newOrder: z.boolean(), newEnquiry: z.boolean(), dealerApp: z.boolean(), lowStock: z.boolean(), lowStockAt: z.number().int().min(0).max(1_000_000), email: line() }),
+  notify: z.object({ newOrder: z.boolean(), newEnquiry: z.boolean(), dealerApp: z.boolean(), lowStock: z.boolean(), jobApp: z.boolean().default(true), lowStockAt: z.number().int().min(0).max(1_000_000), email: line() }),
 });
 export type Settings = z.infer<typeof settingsSchema>;
 
@@ -69,6 +69,22 @@ export const newEnquiry = z.object({
   website: z.string().max(200).optional(),
   type: line(80), name: line(120).trim().min(1), phone, email: z.union([z.literal(''), z.email().max(150)]), subject: line(200).trim().min(1), message: text(4000).trim().min(1),
 });
+
+export const jobFields = z.object({
+  title: line(150).trim().min(1), department: line(100), location: line(150), type: z.enum(['Full-time', 'Part-time', 'Contract', 'Internship']),
+  vacancies: z.number().int().min(1).max(999), experience: line(150), salary: line(150), deadline: z.union([z.literal(''), date]),
+  summary: line(500), description: text(20_000), status: z.enum(['Published', 'Draft', 'Closed']),
+});
+export type Job = z.infer<typeof jobFields> & { id: string; posted: string };
+
+export const applicationFields = z.object({
+  name: line(120).trim().min(1, 'Please enter your name'), phone, email: z.email('Please enter a valid email').max(150),
+  location: line(150).trim(), experience: line(150).trim(), salary: line(100).trim(), coverLetter: text(5000).trim(), consent: z.boolean(),
+});
+export interface Application {
+  id: string; jobId: string; jobTitle: string; name: string; phone: string; email: string; location: string; experience: string; salary: string;
+  coverLetter: string; cvFile: string; cvName: string; cvSize: string; status: 'New' | 'Shortlisted' | 'Interview' | 'Hired' | 'Rejected'; notes: string; date: string;
+}
 
 export interface OrderItem { id: string; name: string; pack: string; qty: number; price: number }
 export interface Order {

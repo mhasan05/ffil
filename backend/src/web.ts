@@ -3,6 +3,7 @@ import { existsSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import fastifyStatic from '@fastify/static';
 import type { App } from './app.ts';
+import { isOpen, openJobs } from './routes/careers.ts';
 import { siteData } from './routes/public.ts';
 
 const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -51,6 +52,10 @@ export function webRoutes({ app, db, config }: App) {
       const n = db.docs.find('news', a);
       return n?.status === 'Published' ? found(`${n.title} | ${name}`, n.excerpt, n.img) : missing;
     }
+    if (area === 'careers' && a && !b) {
+      const j = db.docs.find('job', a);
+      return j && isOpen(j) ? found(`${j.title} — Careers | ${name}`, j.summary || `${j.type} · ${j.location}`, '') : missing;
+    }
     const p = db.docs.list('page').find(x => x.slug === path);
     if (!p || p.status !== 'Published' || p.id === 'not-found') return missing;
     if (p.id === 'order') return { ...found(p.seoTitle || p.title, p.seoDesc, ''), index: false };
@@ -65,7 +70,7 @@ export function webRoutes({ app, db, config }: App) {
     const d = siteData(db, config.siteUrl);
     const paths = [
       ...d.pages.filter(p => p.id !== 'order' && p.id !== 'not-found').map(p => p.slug),
-      ...d.categories.map(c => '/products/category/' + c.id), ...d.products.map(p => '/products/' + p.id), ...d.news.map(n => '/news/' + n.id),
+      ...d.categories.map(c => '/products/category/' + c.id), ...d.products.map(p => '/products/' + p.id), ...d.news.map(n => '/news/' + n.id), ...openJobs(db).map(j => '/careers/' + j.id),
     ];
     return reply.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map(p => `  <url><loc>${esc(config.siteUrl + p)}</loc></url>`).join('\n')}\n</urlset>\n`);
   });

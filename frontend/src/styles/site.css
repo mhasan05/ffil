@@ -614,3 +614,28 @@ a.card:hover { color: var(--ink); transform: translateY(-4px); border-color: #B9
 .plain-head + .sec .prose { font-size: 16px; color: var(--ink-2); --gap: 20px; }
 .plain-head + .sec .prose h2 { font-size: 22px; }
 .sec.flush:first-child { padding-top: clamp(72px, 9vw, 112px); }
+
+/* careers */
+.jobs { display: flex; flex-direction: column; gap: 14px; }
+.job { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px 26px; border: 1px solid var(--border); border-radius: 16px; background: var(--white); color: var(--ink); text-decoration: none; transition: border-color .2s, box-shadow .2s; }
+.job:hover { color: var(--ink); border-color: #B9D9C5; box-shadow: 0 16px 32px rgba(32, 43, 38, .08); }
+.job h3 { font-size: 20px; color: var(--navy); }
+.job p { margin-top: 6px; font-size: 15px; line-height: 1.55; color: var(--muted); }
+.job .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+.job .chips span { padding: 5px 9px; border-radius: 6px; background: #F3F6F3; color: var(--ink-2); font-size: 12px; }
+.job-side { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; flex-shrink: 0; font-size: 13px; color: var(--muted); }
+.job-side .pill { min-height: 44px; padding: 0 18px; display: flex; align-items: center; border-radius: 10px; background: var(--green); color: var(--white); font-family: var(--head); font-weight: 700; font-size: 14px; }
+@media (max-width: 639px) { .job { flex-direction: column; align-items: stretch; padding: 20px; } .job-side { align-items: stretch; } .job-side .pill { justify-content: center; } }
+.job-page { display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: clamp(32px, 5vw, 64px); align-items: start; }
+.job-page .apply { position: sticky; top: 100px; }
+.job-facts { max-width: none; }
+.job-facts > div { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); }
+@media (max-width: 959px) { .job-page { grid-template-columns: minmax(0, 1fr); } .job-page .apply { position: static; } }
+.cv-drop { position: relative; display: flex; flex-direction: column; gap: 4px; padding: 16px; border: 1.5px dashed #C5D2C8; border-radius: 10px; background: var(--surface); cursor: pointer; overflow-wrap: anywhere; }
+.cv-drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.cv-drop:focus-within { outline: 3px solid rgba(0, 139, 72, .45); outline-offset: 2px; }
+.cv-drop b { color: var(--green); font-weight: 700; }
+.cv-drop small { font-weight: 400; color: var(--muted); }
+.field.bad .cv-drop { border-color: var(--red); }
+.apply-jump { display: none; align-self: flex-start; }
+@media (max-width: 959px) { .apply-jump { display: inline-flex; } .job-page .apply { scroll-margin-top: 90px; } }

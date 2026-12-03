@@ -2259,6 +2259,86 @@
    ]
   },
   {
+   "id": "careers",
+   "title": "Careers",
+   "slug": "/careers",
+   "status": "Published",
+   "updated": "2026-12-03",
+   "seoTitle": "Careers | Foster Feed Industries Ltd.",
+   "seoDesc": "Open positions at Foster Feed Industries Ltd. Apply online.",
+   "builtIn": true,
+   "system": true,
+   "note": "Positions are managed under Careers.",
+   "sections": [
+    {
+     "id": "c1",
+     "type": "hero",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Careers",
+      "title": "Grow With Foster Feed Industries",
+      "desc": "Join the team that makes quality feed for farms across Bangladesh. See our open positions and apply online.",
+      "media": "https://images.pexels.com/photos/8442281/pexels-photo-8442281.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "cta1": "",
+      "cta1Link": "",
+      "cta2": "",
+      "cta2Link": ""
+     }
+    },
+    {
+     "id": "c2",
+     "type": "jobs",
+     "enabled": true,
+     "fields": {
+      "eyebrow": "Open Positions",
+      "title": "Current openings",
+      "text": "Choose a position to read the details and apply. We reply to shortlisted candidates.",
+      "empty": "There are no open positions right now. Please check again later, or send your CV through the contact page."
+     }
+    },
+    {
+     "id": "c3",
+     "type": "cards",
+     "enabled": true,
+     "fields": {
+      "bg": "Light",
+      "style": "Numbered",
+      "eyebrow": "Why FFIL",
+      "title": "Working with us",
+      "text": "",
+      "image": "",
+      "items": [
+       {
+        "t": "Learn on the job",
+        "d": "Work with nutritionists, engineers and field advisors who share what they know."
+       },
+       {
+        "t": "Real impact",
+        "d": "Your work reaches farmers, dealers and families across the country."
+       },
+       {
+        "t": "Grow your career",
+        "d": "We promote from within and support training for our people."
+       }
+      ]
+     }
+    },
+    {
+     "id": "c4",
+     "type": "cta",
+     "enabled": true,
+     "fields": {
+      "title": "Questions about working at FFIL?",
+      "text": "Contact our team and we will be happy to help.",
+      "button1": "Contact Us",
+      "button1Link": "/contact",
+      "button2": "",
+      "button2Link": ""
+     }
+    }
+   ]
+  },
+  {
    "id": "privacy",
    "title": "Privacy Policy",
    "slug": "/privacy-policy",
@@ -2408,6 +2488,10 @@
      "to": "/news"
     },
     {
+     "label": "Careers",
+     "to": "/careers"
+    },
+    {
      "label": "Contact Us",
      "to": "/contact"
     }
@@ -2501,7 +2585,8 @@
    "lowStock": true,
    "sms": false,
    "lowStockAt": 50,
-   "email": "fosterfeed26.bd@gmail.com"
+   "email": "fosterfeed26.bd@gmail.com",
+   "jobApp": true
   }
  },
  "media": [

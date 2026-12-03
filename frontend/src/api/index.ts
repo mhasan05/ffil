@@ -2,7 +2,7 @@
 import { blankSection } from './sections';
 import { ApiError, http } from './http';
 import { apply, dropAdmin, getDb, loadAdmin } from './store';
-import type { Article, Category, Dealer, DealerStatus, Enquiry, EnquiryStatus, Media, NewEnquiry, NewOrder, Order, OrderStatus, Page, Product, Section, SectionType, Settings, User } from './types';
+import type { Application, Job, Article, Category, Dealer, DealerStatus, Enquiry, EnquiryStatus, Media, NewEnquiry, NewOrder, Order, OrderStatus, Page, Product, Section, SectionType, Settings, User } from './types';
 
 /* Staff changes run one at a time and in order, so a quick second edit builds on the first. */
 let queue: Promise<unknown> = Promise.resolve();
@@ -164,6 +164,27 @@ export const deletePage = (id: string) => staff(async () => {
   apply(d => { d.pages = d.pages.filter(x => x.id !== id); d.menu = d.menu.filter(x => x !== id); });
 });
 export const setMenu = (menu: string[]) => optimistic(d => { d.menu = menu; }, () => http('PUT', '/api/admin/menu', { menu }));
+
+/* ---------- careers ---------- */
+export const applyForJob = (id: string, form: FormData) => http('POST', `/api/careers/${id}/apply`, form);
+export const saveJob = (j: Job) => staff(async () => {
+  const { id, posted: _, ...body } = j;
+  const x = await http<Job>(id ? 'PUT' : 'POST', '/api/admin/jobs' + (id && '/' + id), body);
+  apply(d => { if (id) swap(d.jobs, x, y => y.id === id); else d.jobs.unshift(x); });
+  return x;
+});
+export const deleteJob = (id: string) => staff(async () => {
+  await http('DELETE', `/api/admin/jobs/${id}`);
+  apply(d => { d.jobs = d.jobs.filter(x => x.id !== id); });
+});
+export const patchApplication = (id: string, patch: Partial<Pick<Application, 'status' | 'notes'>>) => staff(async () => {
+  const x = await http<Application>('PATCH', `/api/admin/applications/${id}`, patch);
+  apply(d => swap(d.applications, x, y => y.id === id));
+});
+export const deleteApplication = (id: string) => staff(async () => {
+  await http('DELETE', `/api/admin/applications/${id}`);
+  apply(d => { d.applications = d.applications.filter(x => x.id !== id); });
+});
 
 /* ---------- users, settings, content restore ---------- */
 export interface Invite { sent: boolean; link?: string }

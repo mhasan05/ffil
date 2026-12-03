@@ -50,6 +50,7 @@ export const SECTION_TYPES: Record<SectionType, SectionDef> = {
   contact: { label: 'Contact form', desc: 'Enquiry form, with an optional map beside it', fields: [title, t('address', 'Map address', 'Leave empty to show the form without a map.'), t('followTitle', 'Social box title'), t('followText', 'Social box text')] },
   map: { label: 'Map', desc: 'Office location map', fields: [t('address', 'Address')] },
   cta: { label: 'Call to action', desc: 'Green banner with buttons', fields: [title, text, t('button1', 'Button 1'), t('button1Link', 'Button 1 link'), t('button2', 'Button 2'), t('button2Link', 'Button 2 link')] },
+  jobs: { label: 'Open positions', desc: 'Positions from Careers, each linking to its apply page', fields: [eyebrow, title, text, area('empty', 'Message when nothing is open')] },
   richText: { label: 'Rich text', desc: 'Headings and paragraphs', fields: [title, area('body', 'Body', FORMAT)] },
 };
 

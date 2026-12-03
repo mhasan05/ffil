@@ -8,6 +8,7 @@ import Order from './pages/Order';
 import SitePage from './pages/SitePage';
 import { CategoryPage, ProductPage } from './pages/catalogue';
 import { ArticlePage } from './pages/news';
+import { JobPage } from './pages/careers';
 import './styles/base.css';
 import './styles/site.css';
 
@@ -24,6 +25,7 @@ const app = (
           <Route path="products/category/:id" element={<CategoryPage />} />
           <Route path="products/:id" element={<ProductPage />} />
           <Route path="news/:id" element={<ArticlePage />} />
+          <Route path="careers/:id" element={<JobPage />} />
           <Route path="order" element={<Order />} />
           <Route path="*" element={<SitePage />} />
         </Route>
