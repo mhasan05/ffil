@@ -1,0 +1,433 @@
+[
+ {
+  "product": {
+   "id": "broiler-starter",
+   "code": "101C",
+   "name": "Broiler Starter",
+   "form": "Crumble",
+   "stage": "Day 1 – 13",
+   "nutrition": [
+    {
+     "k": "Moisture (max)",
+     "v": "12.50%"
+    },
+    {
+     "k": "Crude Protein (min)",
+     "v": "21.50%"
+    },
+    {
+     "k": "Calcium",
+     "v": "0.9 – 1.25%"
+    },
+    {
+     "k": "Phosphorus (min)",
+     "v": "0.40%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "4.00%"
+    },
+    {
+     "k": "Metabolizable Energy (min)",
+     "v": "2950 kcal/kg"
+    }
+   ],
+   "shelfLife": "2 months from manufacture",
+   "image": "/assets/products/101c.webp",
+   "overview": "FFIL Broiler Starter (101C) is a crumble feed for the day 1 – 13 stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "benefits": [
+    "Balanced protein and energy for the day 1 – 13 stage",
+    "Consistent crumble quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "short": "Crumble starter feed for broiler chicks from day 1 to day 13."
+  },
+  "replaces": "FF-BS 101"
+ },
+ {
+  "product": {
+   "id": "broiler-finisher",
+   "code": "103P",
+   "name": "Broiler Finisher",
+   "form": "Pellet",
+   "stage": "Day 25 – Sale",
+   "nutrition": [
+    {
+     "k": "Moisture (max)",
+     "v": "12.50%"
+    },
+    {
+     "k": "Crude Protein (min)",
+     "v": "20.00%"
+    },
+    {
+     "k": "Calcium",
+     "v": "0.85 – 1.20%"
+    },
+    {
+     "k": "Phosphorus (min)",
+     "v": "0.40%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "6.00%"
+    },
+    {
+     "k": "Metabolizable Energy (min)",
+     "v": "3120 kcal/kg"
+    }
+   ],
+   "shelfLife": "2 months from manufacture",
+   "image": "/assets/products/103p.webp",
+   "overview": "FFIL Broiler Finisher (103P) is a pellet feed for the day 25 – sale stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "benefits": [
+    "Balanced protein and energy for the day 25 – sale stage",
+    "Consistent pellet quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "short": "Pellet finisher feed for broilers from day 25 until sale."
+  },
+  "replaces": "FF-BF 103"
+ },
+ {
+  "product": {
+   "id": "layer-starter",
+   "code": "201C",
+   "name": "Layer Starter",
+   "form": "Crumble",
+   "stage": "Week 1 – 8",
+   "nutrition": [
+    {
+     "k": "Moisture (max)",
+     "v": "12.00%"
+    },
+    {
+     "k": "Crude Protein (min)",
+     "v": "16.00%"
+    },
+    {
+     "k": "Crude Fibre (min)",
+     "v": "5.00%"
+    },
+    {
+     "k": "Calcium",
+     "v": "0.9 – 2.0%"
+    },
+    {
+     "k": "Phosphorus (min)",
+     "v": "0.60%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "3.50%"
+    },
+    {
+     "k": "Metabolizable Energy (min)",
+     "v": "3250 kcal/kg"
+    }
+   ],
+   "shelfLife": "2 months from manufacture",
+   "image": "/assets/products/201c.webp",
+   "overview": "FFIL Layer Starter (201C) is a crumble feed for the week 1 – 8 stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "benefits": [
+    "Balanced protein and energy for the week 1 – 8 stage",
+    "Consistent crumble quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "cat": "poultry",
+   "short": "Starter feed for layer chicks from week 1 to week 8.",
+   "packs": [
+    {
+     "size": "50 kg",
+     "price": 0
+    }
+   ],
+   "feeding": [],
+   "stock": 0,
+   "status": "Draft",
+   "featured": false,
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  "replaces": null,
+  "after": "broiler-finisher"
+ },
+ {
+  "product": {
+   "id": "layer-grower",
+   "code": "202C",
+   "name": "Layer Grower",
+   "form": "Crumble",
+   "stage": "Week 9 – 19",
+   "nutrition": [
+    {
+     "k": "Moisture (max)",
+     "v": "12.00%"
+    },
+    {
+     "k": "Crude Protein (min)",
+     "v": "16.00%"
+    },
+    {
+     "k": "Crude Fibre (min)",
+     "v": "5.00%"
+    },
+    {
+     "k": "Calcium",
+     "v": "0.9 – 2.0%"
+    },
+    {
+     "k": "Phosphorus (min)",
+     "v": "0.60%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "3.50%"
+    },
+    {
+     "k": "Metabolizable Energy (min)",
+     "v": "3150 kcal/kg"
+    }
+   ],
+   "shelfLife": "2 months from manufacture",
+   "image": "/assets/products/202c.webp",
+   "overview": "FFIL Layer Grower (202C) is a crumble feed for the week 9 – 19 stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "benefits": [
+    "Balanced protein and energy for the week 9 – 19 stage",
+    "Consistent crumble quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "short": "Crumble grower feed for layer pullets from week 9 to week 19."
+  },
+  "replaces": "FF-LG 201"
+ },
+ {
+  "product": {
+   "id": "layer-production",
+   "code": "203M",
+   "name": "Layer 1 (Mash)",
+   "form": "Mash",
+   "stage": "Week 20 – 45",
+   "nutrition": [
+    {
+     "k": "Moisture (max)",
+     "v": "12.00%"
+    },
+    {
+     "k": "Crude Protein (min)",
+     "v": "17.00%"
+    },
+    {
+     "k": "Crude Fibre (min)",
+     "v": "4.00%"
+    },
+    {
+     "k": "Calcium",
+     "v": "3.5 – 4.5%"
+    },
+    {
+     "k": "Phosphorus (min)",
+     "v": "0.50%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "4.00%"
+    },
+    {
+     "k": "Metabolizable Energy (min)",
+     "v": "3010 kcal/kg"
+    }
+   ],
+   "shelfLife": "2 months from manufacture",
+   "image": "/assets/products/203m.webp",
+   "overview": "FFIL Layer 1 (Mash) (203M) is a mash feed for the week 20 – 45 stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "benefits": [
+    "Balanced protein and energy for the week 20 – 45 stage",
+    "Consistent mash quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "short": "Mash feed for laying hens from week 20 to week 45."
+  },
+  "replaces": "FF-LP 202"
+ },
+ {
+  "product": {
+   "id": "layer-2-mash",
+   "code": "204M",
+   "name": "Layer 2 (Mash)",
+   "form": "Mash",
+   "stage": "Week 46 – Culling",
+   "nutrition": [
+    {
+     "k": "Moisture (max)",
+     "v": "12.00%"
+    },
+    {
+     "k": "Crude Protein (min)",
+     "v": "17.00%"
+    },
+    {
+     "k": "Crude Fibre (min)",
+     "v": "4.00%"
+    },
+    {
+     "k": "Calcium",
+     "v": "3.5 – 4.5%"
+    },
+    {
+     "k": "Phosphorus (min)",
+     "v": "0.50%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "4.00%"
+    },
+    {
+     "k": "Metabolizable Energy (min)",
+     "v": "2995 kcal/kg"
+    }
+   ],
+   "shelfLife": "2 months from manufacture",
+   "image": "/assets/products/204m.webp",
+   "overview": "FFIL Layer 2 (Mash) (204M) is a mash feed for the week 46 – culling stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "benefits": [
+    "Balanced protein and energy for the week 46 – culling stage",
+    "Consistent mash quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "cat": "poultry",
+   "short": "Mash feed for laying hens from week 46 until culling.",
+   "packs": [
+    {
+     "size": "50 kg",
+     "price": 0
+    }
+   ],
+   "feeding": [],
+   "stock": 0,
+   "status": "Draft",
+   "featured": false,
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  "replaces": null,
+  "after": "layer-production"
+ },
+ {
+  "product": {
+   "id": "sonali-starter",
+   "code": "301C",
+   "name": "Sonali Starter",
+   "form": "Crumble",
+   "stage": "Day 1 – 30",
+   "nutrition": [
+    {
+     "k": "Moisture (max)",
+     "v": "12.00%"
+    },
+    {
+     "k": "Crude Protein (min)",
+     "v": "21.00%"
+    },
+    {
+     "k": "Crude Fibre (min)",
+     "v": "4.50%"
+    },
+    {
+     "k": "Calcium",
+     "v": "0.9 – 2.0%"
+    },
+    {
+     "k": "Phosphorus (min)",
+     "v": "0.70%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "4.00%"
+    },
+    {
+     "k": "Metabolizable Energy (min)",
+     "v": "3450 kcal/kg"
+    }
+   ],
+   "shelfLife": "2 months from manufacture",
+   "image": "/assets/products/301c.webp",
+   "overview": "FFIL Sonali Starter (301C) is a crumble feed for the day 1 – 30 stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "benefits": [
+    "Balanced protein and energy for the day 1 – 30 stage",
+    "Consistent crumble quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "cat": "poultry",
+   "short": "Starter feed for Sonali chicks from day 1 to day 30.",
+   "packs": [
+    {
+     "size": "50 kg",
+     "price": 0
+    }
+   ],
+   "feeding": [],
+   "stock": 0,
+   "status": "Draft",
+   "featured": false,
+   "storage": "Cool, dry place on pallets, away from sunlight"
+  },
+  "replaces": null,
+  "after": "layer-2-mash"
+ },
+ {
+  "product": {
+   "id": "sonali-feed",
+   "code": "302P",
+   "name": "Sonali Grower",
+   "form": "Pellet",
+   "stage": "Day 31 – Sale",
+   "nutrition": [
+    {
+     "k": "Moisture (max)",
+     "v": "12.00%"
+    },
+    {
+     "k": "Crude Protein (min)",
+     "v": "20.00%"
+    },
+    {
+     "k": "Crude Fibre (min)",
+     "v": "4.00%"
+    },
+    {
+     "k": "Calcium",
+     "v": "0.9 – 2.0%"
+    },
+    {
+     "k": "Phosphorus (min)",
+     "v": "0.60%"
+    },
+    {
+     "k": "Crude Fat (min)",
+     "v": "4.00%"
+    },
+    {
+     "k": "Metabolizable Energy (min)",
+     "v": "3450 kcal/kg"
+    }
+   ],
+   "shelfLife": "2 months from manufacture",
+   "image": "/assets/products/302p.webp",
+   "overview": "FFIL Sonali Grower (302P) is a pellet feed for the day 31 – sale stage, produced from selected raw materials and balanced for protein, energy, vitamins and minerals.",
+   "benefits": [
+    "Balanced protein and energy for the day 31 – sale stage",
+    "Consistent pellet quality from batch to batch",
+    "Added vitamins, minerals and trace elements",
+    "Produced under documented quality checks"
+   ],
+   "short": "Pellet grower feed for Sonali birds from day 31 until sale."
+  },
+  "replaces": "FF-SG 301"
+ }
+]

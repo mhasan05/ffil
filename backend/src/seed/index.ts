@@ -41,6 +41,21 @@ export function upgradeContent(db: Db) {
   if (!db.kv.get('settings')) return;
   const done = new Set(db.kv.get<string[]>('upgrades') ?? []);
   const step = (name: string, fn: () => void) => { if (!done.has(name)) db.tx(() => { fn(); done.add(name); db.kv.set('upgrades', [...done]); }); };
+  // Real bag artwork and details. A product is updated only if it still has its original placeholder code,
+  // so anything already edited in the admin is left alone apart from getting a picture.
+  step('bag-products', () => {
+    const bags = read<{ product: Partial<Product> & { id: string; code: string; image: string; name: string }; replaces: string | null; after?: string }[]>('bag-products');
+    for (const { product: p, replaces, after } of bags) {
+      const now = db.docs.find('product', p.id);
+      if (now) {
+        if (replaces && now.code === replaces) db.docs.save('product', { ...now, ...p });
+        else if (!now.image) db.docs.save('product', { ...now, image: p.image });
+      } else if (!replaces && db.docs.find('category', 'poultry')) {
+        db.docs.insert('product', p as Product, after && db.docs.find('product', after) ? { after } : 'last');
+      }
+      if (!db.docs.list('media').some(m => m.url === p.image)) db.docs.insert('media', { id: 'bag-' + p.code.toLowerCase(), name: `${p.code} ${p.name} bag.webp`, url: p.image, size: '' });
+    }
+  });
   step('careers-page', () => {
     if (!db.docs.find('page', 'careers') && !db.docs.list('page').some(p => p.slug === '/careers')) {
       db.docs.insert('page', { ...read<Page>('careers-page'), updated: today(), rev: 0 }, { after: db.docs.find('page', 'contact') ? 'contact' : db.docs.list('page').at(-1)!.id });

@@ -13,7 +13,7 @@ export const ORDER_STATUSES = ['Pending', 'Confirmed', 'Dispatched', 'Delivered'
 
 export const productFields = z.object({
   name: line().trim().min(1), code: line(60).trim().min(1), cat: id, form: line(), stage: line(), short: line(400), overview: text(3000),
-  packs: z.array(z.object({ size: line(40).trim().min(1), price: taka.min(1) })).min(1, 'Add at least one pack').max(20)
+  packs: z.array(z.object({ size: line(40).trim().min(1), price: taka })).min(1, 'Add at least one pack').max(20)
     .refine(p => new Set(p.map(x => x.size.toLowerCase())).size === p.length, 'Each pack needs a different size'),
   nutrition: z.array(kv).max(40), feeding: z.array(kv).max(40), benefits: z.array(line(300)).max(30),
   stock: z.number().int().min(0).max(10_000_000), status: z.enum(['Published', 'Draft']), featured: z.boolean(),

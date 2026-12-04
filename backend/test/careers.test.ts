@@ -146,3 +146,33 @@ test('only careers roles manage positions and applications', async () => {
   assert.deepEqual([r.json().status, r.json().notes], ['Shortlisted', 'Call Sunday']);
   assert.equal((await hr('PATCH', `/api/admin/applications/${a.id}`, { status: 'Married' })).statusCode, 400);
 });
+
+test('bag artwork: old databases are updated, admin edits are kept, new bags arrive as drafts', async () => {
+  // Make the database look like it did before the bags existed.
+  db.docs.save('product', { ...db.docs.need('product', 'broiler-starter'), code: 'FF-BS 101', stage: 'Day 1 – 10', image: undefined });
+  db.docs.save('product', { ...db.docs.need('product', 'layer-grower'), code: 'MY-OWN', name: 'Edited by admin', image: undefined });
+  for (const id of ['layer-starter', 'layer-2-mash', 'sonali-starter']) db.docs.remove('product', id);
+  db.kv.set('upgrades', ['careers-page']);
+  await buildApp({ ...loadConfig({}), dataDir: dir, webDir: web }, db, { rateLimit: false });
+  const p = (id: string) => db.docs.need('product', id);
+  assert.deepEqual([p('broiler-starter').code, p('broiler-starter').stage, p('broiler-starter').image], ['101C', 'Day 1 – 13', '/assets/products/101c.webp']);
+  assert.deepEqual([p('broiler-starter').packs.length, p('broiler-starter').packs[0].price > 0], [2, true], 'prices are kept');
+  assert.deepEqual([p('layer-grower').code, p('layer-grower').name, p('layer-grower').image], ['MY-OWN', 'Edited by admin', '/assets/products/202c.webp']);
+  assert.deepEqual(['layer-starter', 'layer-2-mash', 'sonali-starter'].map(id => p(id).status), ['Draft', 'Draft', 'Draft']);
+  const order = db.docs.list('product').map(x => x.id);
+  assert.equal(order.indexOf('layer-starter'), order.indexOf('broiler-finisher') + 1);
+  assert.equal(db.docs.list('media').filter(m => m.url.startsWith('/assets/products/')).length, 8);
+  const site = (await ctx.app.inject('/api/site')).json();
+  assert.ok(!site.products.some((x: { id: string }) => x.id === 'layer-starter'), 'drafts are not public');
+});
+
+test('a draft may wait for its price; publishing needs one', async () => {
+  const call = await staff('Quality Officer');
+  const { id: _, ...draft } = db.docs.need('product', 'layer-starter');
+  assert.equal((await call('PUT', '/api/admin/products/layer-starter', draft)).statusCode, 200);
+  assert.match((await call('PATCH', '/api/admin/products/layer-starter', { status: 'Published' })).body, /Set a price/);
+  assert.equal((await call('PUT', '/api/admin/products/layer-starter', { ...draft, status: 'Published' })).statusCode, 400);
+  const priced = { ...draft, packs: [{ size: '50 kg', price: 3300 }] };
+  assert.equal((await call('PUT', '/api/admin/products/layer-starter', priced)).statusCode, 200);
+  assert.equal((await call('PATCH', '/api/admin/products/layer-starter', { status: 'Published' })).statusCode, 200);
+});

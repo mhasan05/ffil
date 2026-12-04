@@ -37,7 +37,7 @@ export function Products() {
                 <span className="wide two"><span className="thumb-a" style={{ width: 40, height: 40, borderRadius: 8, background: '#F3F6F3', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, overflow: 'hidden' }}>{p.image ? <img src={p.image} alt="" /> : <span className="mini-bag" style={{ width: 20, height: 26, borderBottomWidth: 5, borderColor: c.color }} />}</span><span><b>{p.name}</b><small style={{ color: c.color, fontWeight: 600 }}>{c.name}</small></span></span>
                 <span data-l="Code" style={{ fontSize: 13, color: 'var(--muted)' }}>{p.code}</span>
                 <span data-l="Packs" style={{ fontSize: 13 }}>{p.packs.map(x => x.size).join(', ')}</span>
-                <span data-l="Price" style={{ fontSize: 13, fontWeight: 600 }}>{taka(lo)}{hi > lo && ' – ' + taka(hi)}</span>
+                <span data-l="Price" style={{ fontSize: 13, fontWeight: 600 }}>{lo < 1 ? <span style={{ color: 'var(--red)' }}>No price yet</span> : <>{taka(lo)}{hi > lo && ' – ' + taka(hi)}</>}</span>
                 <b data-l="Stock" style={{ color: p.stock < lowStockAt ? 'var(--red)' : undefined }}>{p.stock}</b>
                 <Badge s={p.status} title="Toggle publish" onClick={() => run(patchProduct(p.id, { status: p.status === 'Published' ? 'Draft' : 'Published' }), p.status === 'Published' ? 'Product unpublished' : 'Product published')} />
                 <button type="button" aria-label={p.featured ? 'Remove from homepage' : 'Feature on homepage'} aria-pressed={p.featured} title="Featured on homepage" style={{ border: 0, background: 'none', padding: 4, fontSize: 18, textAlign: 'left', color: p.featured ? '#E0A100' : '#C5D2C8' }} onClick={() => run(patchProduct(p.id, { featured: !p.featured }), p.featured ? 'Removed from featured' : 'Added to homepage featured')}>{p.featured ? '★' : '☆'}</button>
@@ -73,7 +73,7 @@ function ProductForm({ initial }: { initial: Product }) {
   const up = (patch: Partial<Product>) => setE(x => ({ ...x, ...patch }));
   const text = (k: 'name' | 'code' | 'form' | 'stage' | 'short' | 'overview' | 'cat' | 'shelfLife' | 'storage') => ({ value: e[k], onChange: (ev: { target: { value: string } }) => up({ [k]: ev.target.value }) });
   const sizes = e.packs.map(p => p.size.trim().toLowerCase());
-  const badPacks = e.packs.length === 0 || e.packs.some(p => !p.size.trim() || !(p.price > 0)) || new Set(sizes).size !== sizes.length;
+  const badPacks = e.packs.length === 0 || e.packs.some(p => !p.size.trim() || (e.status === 'Published' && !(p.price > 0))) || new Set(sizes).size !== sizes.length;
 
   const save = async () => {
     setTried(true);
@@ -120,7 +120,7 @@ function ProductForm({ initial }: { initial: Product }) {
               const set = (patch: Partial<typeof r>) => up({ packs: e.packs.map((x, j) => (j === i ? { ...x, ...patch } : x)) });
               return <div key={i} className="pair"><input className="inp" aria-label="Pack size" placeholder="Pack size (e.g. 50 kg)" value={r.size} onChange={ev => set({ size: ev.target.value })} /><input className="inp" aria-label="Price in taka" inputMode="numeric" placeholder="Price ৳" value={r.price || ''} onChange={ev => set({ price: Number(digits(ev.target.value)) })} /><button type="button" className="icon red" aria-label="Remove pack" onClick={() => up({ packs: e.packs.filter((_, j) => j !== i) })}>✕</button></div>;
             })}
-            {tried && badPacks && <span className="field-err">Add at least one pack. Each needs a different size and a price.</span>}
+            {tried && badPacks && <span className="field-err">{e.status === 'Published' ? 'Add at least one pack. Each needs a different size and a price.' : 'Add at least one pack. Each needs a different size.'}</span>}
           </div>
           {pairs('nutrition', 'Nutritional information', 'Parameter', 'Value')}
           {pairs('feeding', 'Feeding guidelines', 'Stage / age', 'Amount')}

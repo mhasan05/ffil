@@ -53,6 +53,8 @@ export function adminRoutes({ app, db, auth, config, mailer }: App) {
 
   /* ---------- products & categories ---------- */
   const checkCategory = (id: string) => { if (!docs.find('category', id)) throw new HttpError(400, 'Choose a category'); };
+  /** A draft may wait for its prices; a published product may not. */
+  const checkPrices = (p: Pick<Product, 'status' | 'packs'>) => { if (p.status === 'Published' && p.packs.some(k => k.price < 1)) throw new HttpError(400, 'Set a price for every pack before publishing'); };
   function lowStockAlert(before: Product | undefined, after: Product) {
     const { notify } = db.settings();
     if (notify.lowStock && after.stock < notify.lowStockAt && (before?.stock ?? Infinity) >= notify.lowStockAt) {
@@ -62,12 +64,14 @@ export function adminRoutes({ app, db, auth, config, mailer }: App) {
   app.post('/api/admin/products', { preHandler: guard('catalogue') }, async (req, reply) => {
     const p = productFields.parse(req.body);
     checkCategory(p.cat);
+    checkPrices(p);
     reply.code(201);
     return docs.insert('product', { ...p, id: uniqueId(slugify(p.name), docs.ids('product')) });
   });
   app.put<P>('/api/admin/products/:id', { preHandler: guard('catalogue') }, async req => {
     const p = productFields.parse(req.body);
     checkCategory(p.cat);
+    checkPrices(p);
     const before = docs.need('product', req.params.id);
     const after = docs.save('product', { ...p, id: before.id });
     lowStockAlert(before, after);
@@ -76,6 +80,7 @@ export function adminRoutes({ app, db, auth, config, mailer }: App) {
   app.patch<P>('/api/admin/products/:id', { preHandler: guard('catalogue') }, async req => {
     const patch = productFields.pick({ status: true, featured: true, stock: true }).partial().parse(req.body);
     const before = docs.need('product', req.params.id);
+    checkPrices({ ...before, ...patch });
     const after = docs.save('product', { ...before, ...patch });
     lowStockAlert(before, after);
     return after;
@@ -222,6 +227,7 @@ export function adminRoutes({ app, db, auth, config, mailer }: App) {
     const c = z.object({ products: z.array(productSchema).max(2000), categories: z.array(categorySchema).min(1).max(200), news: z.array(articleSchema).max(5000), pages: z.array(pageSchema).max(500), menu: z.array(z.string()).max(30), settings: settingsSchema }).parse(req.body);
     const ids = new Set(c.categories.map(x => x.id));
     if (c.products.some(p => !ids.has(p.cat))) throw new HttpError(400, 'A product in this file has no category');
+    c.products.forEach(checkPrices);
     for (const id of ['home', 'products', 'news', 'order', 'not-found']) if (!c.pages.some(p => p.id === id)) throw new HttpError(400, `The "${id}" page is missing from this file`);
     if (new Set(c.pages.map(p => p.slug)).size !== c.pages.length) throw new HttpError(400, 'Two pages in this file use the same URL');
     db.tx(() => {

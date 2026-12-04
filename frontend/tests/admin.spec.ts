@@ -88,7 +88,7 @@ test.describe('signed in', () => {
   test('product, article, media and settings', async ({ page }) => {
     await page.goto('/admin/products/new');
     await page.getByText('Save product').click();
-    expect(await page.locator('.field-err').count()).toBeGreaterThan(2);
+    expect(await page.locator('.field-err').count()).toBe(2); // name and code; a draft may wait for its price
     await page.getByRole('textbox', { name: /^Product name/ }).fill('Duck Feed');
     await page.getByRole('textbox', { name: /^Product code/ }).fill('FF-D1');
     await page.getByLabel('Price in taka').fill('2500');
